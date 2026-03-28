@@ -82,9 +82,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "production/")
 		)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
@@ -13557,6 +13557,127 @@
 		(layer "Edge.Cuts")
 		(uuid "d70dccf9-3436-4ab9-b68e-56bb5ec425ee")
 	)
+	(gr_text "DimUP\n"
+		(at 131.753929 78.71 0)
+		(layer "F.SilkS")
+		(uuid "36c6921d-9fba-4ccc-a36d-a1778f74434d")
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "DimDWN"
+		(at 136.262501 80.29 0)
+		(layer "F.SilkS")
+		(uuid "ba3c9201-a549-40b9-8fcd-8530a1b55f87")
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "DimUP\n"
+		(at 141.913929 78.71 0)
+		(layer "F.SilkS")
+		(uuid "07a77d06-1cbf-4b10-b5d5-a1ffbac175aa")
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "DimDWN"
+		(at 146.422501 80.29 0)
+		(layer "F.SilkS")
+		(uuid "210ac608-944f-4a78-b43a-afec280472e5")
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Common"
+		(at 151.312024 78.68 0)
+		(layer "F.SilkS")
+		(uuid "9865a347-ae99-4f27-92c0-dfcb56254d05")
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "DimUP\n"
+		(at 160.521905 78.45 0)
+		(layer "F.SilkS")
+		(uuid "508f090f-b3bd-4287-a583-d2f2e9616da0")
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "0x20"
+		(at 162.61 60.55 0)
+		(layer "F.SilkS")
+		(uuid "9c56efdc-ee5c-4e8f-87d4-a677122f0369")
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "DimDWN"
+		(at 165.030477 80.03 0)
+		(layer "F.SilkS")
+		(uuid "5b56ce47-cbfb-4957-a6d2-595dca429251")
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "DimUP\n"
+		(at 170.681905 78.45 0)
+		(layer "F.SilkS")
+		(uuid "87d4546c-79fd-41a7-b475-fea35b33b78b")
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "DimDWN"
+		(at 175.190477 80.03 0)
+		(layer "F.SilkS")
+		(uuid "f223b1f8-c76b-4c8e-8e68-af069a75cf1d")
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Common"
+		(at 180.08 78.42 0)
+		(layer "F.SilkS")
+		(uuid "9695f7db-9e66-469e-98ba-552b1dd914ec")
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "PWR"
 		(at 133.027322 18.37 0)
 		(layer "F.SilkS")
@@ -13744,6 +13865,18 @@
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.1875)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "12 Vdc\n24 Vdc"
+		(at 143.61 21.89 0)
+		(layer "F.SilkS")
+		(uuid "2e350009-2097-4c88-b48d-4806de080683")
+		(effects
+			(font
+				(size 1.5 1.5)
 				(thickness 0.1875)
 			)
 			(justify left bottom)
