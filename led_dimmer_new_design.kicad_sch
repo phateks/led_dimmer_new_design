@@ -4637,6 +4637,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 161.29) (xy 204.47 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37ea22a0-a6ca-41f2-970c-a1dfe2ed781c")
+	)
+	(wire
+		(pts
 			(xy 160.02 68.58) (xy 160.02 76.2)
 		)
 		(stroke
@@ -5204,16 +5214,6 @@
 			(type default)
 		)
 		(uuid "b1dccae2-62bc-4c81-95cd-a7d72d2156d4")
-	)
-	(wire
-		(pts
-			(xy 201.93 161.29) (xy 204.47 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4755698-f18c-4753-94ad-63b9d6dc5417")
 	)
 	(wire
 		(pts
@@ -10145,7 +10145,7 @@
 	)
 	(symbol
 		(lib_id "desk:5973324507F")
-		(at 204.47 161.29 0)
+		(at 219.71 161.29 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10156,16 +10156,6 @@
 		(fields_autoplaced yes)
 		(uuid "6bb7c492-f85e-429b-84c2-a53563c490aa")
 		(property "Reference" "LED1"
-			(at 212.09 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "5973324507F"
 			(at 212.09 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10175,8 +10165,18 @@
 				)
 			)
 		)
+		(property "Value" "5973324507F"
+			(at 212.09 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "desk:5973324507F"
-			(at 217.17 254.94 0)
+			(at 207.01 67.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10188,7 +10188,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3-us-west-2.amazonaws.com/catsy.557/C18367A.pdf"
-			(at 217.17 354.94 0)
+			(at 207.01 -32.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10200,7 +10200,7 @@
 			)
 		)
 		(property "Description" "Green 527nm LED Indication - Discrete 3V 0603 (1608 Metric)"
-			(at 204.47 161.29 0)
+			(at 219.71 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10211,7 +10211,7 @@
 			)
 		)
 		(property "Height" "0.677"
-			(at 217.17 554.94 0)
+			(at 207.01 -232.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10223,7 +10223,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Dialight"
-			(at 217.17 654.94 0)
+			(at 207.01 -332.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10235,7 +10235,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "5973324507F"
-			(at 217.17 754.94 0)
+			(at 207.01 -432.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10247,7 +10247,7 @@
 			)
 		)
 		(property "Mouser Part Number" "645-5973324507F"
-			(at 217.17 854.94 0)
+			(at 207.01 -532.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10259,7 +10259,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Dialight/5973324507F?qs=gTYE2QTfZfRQvTQx8uApgw%3D%3D"
-			(at 217.17 954.94 0)
+			(at 207.01 -632.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10271,7 +10271,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 217.17 1054.94 0)
+			(at 207.01 -732.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10283,7 +10283,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 217.17 1154.94 0)
+			(at 207.01 -832.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12495,7 +12495,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "100Ohm"
 			(at 39.37 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
