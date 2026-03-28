@@ -1350,7 +1350,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R17"
-			(at 0 -1.65 90)
+			(at -3.14 -0.14 90)
 			(layer "F.SilkS")
 			(uuid "01b345eb-9a6b-430e-9175-972144efeb16")
 			(effects
@@ -2992,7 +2992,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R24"
-			(at 0 -1.65 90)
+			(at 3.23 -0.04 90)
 			(layer "F.SilkS")
 			(uuid "23c69b26-859c-4d9e-998b-569178fe8064")
 			(effects
@@ -3308,7 +3308,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R21"
-			(at 0 -1.65 90)
+			(at 3.21 -0.02 90)
 			(layer "F.SilkS")
 			(uuid "8ed71f7a-afd7-4492-8a36-e1d8816a11c4")
 			(effects
@@ -4721,7 +4721,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R22"
-			(at 0 -1.65 90)
+			(at 3.23 0.04 90)
 			(layer "F.SilkS")
 			(uuid "bd1fb187-6bb7-4918-a15c-3b0f6b7bbc76")
 			(effects
@@ -8375,7 +8375,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R18"
-			(at 0 -1.65 90)
+			(at -3.14 -0.06 90)
 			(layer "F.SilkS")
 			(uuid "6b619225-2107-4184-b140-a881729e0073")
 			(effects
@@ -8965,7 +8965,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R20"
-			(at 0 -1.65 90)
+			(at -3.15 -0.02 90)
 			(layer "F.SilkS")
 			(uuid "9fbe9642-92e9-47b9-9697-db513cd82b4a")
 			(effects
@@ -9123,7 +9123,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R19"
-			(at 0 -1.65 90)
+			(at -3.14 -0.07 90)
 			(layer "F.SilkS")
 			(uuid "faeda689-532a-4701-9f5f-ebd05943a0d6")
 			(effects
@@ -9439,7 +9439,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R23"
-			(at 0 -1.65 90)
+			(at 3.25 -0.06 90)
 			(layer "F.SilkS")
 			(uuid "50512e63-1e85-4343-acbe-bf88a20a0986")
 			(effects
@@ -16474,6 +16474,14 @@
 		(uuid "b98f1572-924e-4924-abae-0b74092886d8")
 	)
 	(segment
+		(start 199.66 64.2)
+		(end 199.66 61.53)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(LED1-A)")
+		(uuid "49e2a5d4-79f5-4ddc-a14c-204aa5997754")
+	)
+	(segment
 		(start 201.25 67.79)
 		(end 199.66 66.2)
 		(width 0.2)
@@ -16616,14 +16624,6 @@
 		(layer "F.Cu")
 		(net "Dim1")
 		(uuid "43fc9cd3-cb04-46e9-9c08-9ed9611fdea8")
-	)
-	(segment
-		(start 199.66 64.2)
-		(end 199.66 61.53)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(LED1-A)")
-		(uuid "49e2a5d4-79f5-4ddc-a14c-204aa5997754")
 	)
 	(zone
 		(net "GND")
