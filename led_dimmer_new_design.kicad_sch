@@ -1740,448 +1740,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Interface_UART:MAX3485"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -6.985 13.97 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "MAX3485"
-				(at 1.905 13.97 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-				(at 0 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://datasheets.maximintegrated.com/en/ds/MAX3483-MAX3491.pdf"
-				(at 0 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "True RS-485/RS-422, 10Mbps, Slew-Rate Limited, with low-power shutdown, with receiver/driver enable, 32 receiver drive capacitity, DIP-8 and SOIC-8"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "RS-485 RS-422 UART line-driver transceiver"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "DIP*W7.62mm* SOIC*3.9x4.9mm*P1.27mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MAX3485_0_1"
-				(rectangle
-					(start -7.62 12.7)
-					(end 7.62 -12.7)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -4.191 2.54) (xy -1.27 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -4.191 0) (xy -0.889 0) (xy -0.889 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.175 5.08) (xy -4.191 5.08) (xy -4.064 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -5.08) (xy -4.191 -5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.413 -5.08) (xy -2.413 -1.27) (xy 2.667 -4.826) (xy -2.413 -8.89) (xy -2.413 -5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 -7.62) (xy 5.08 -7.62)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0.381 -2.54)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.889 -2.54) (xy 3.81 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 7.62) (xy 5.715 7.62)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.048 2.54) (xy 5.715 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 3.81 2.54)
-					(radius 0.2794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 -2.54) (xy 3.81 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -7.62) (xy 5.08 7.62)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "MAX3485_1_1"
-				(circle
-					(center -0.762 2.54)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 4.826) (xy 2.032 8.636) (xy -3.048 5.08) (xy 2.032 1.016) (xy 2.032 4.826)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 2.54)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 5.08 7.62)
-					(radius 0.2794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(pin output line
-					(at -10.16 5.08 0)
-					(length 2.54)
-					(name "RO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "~{RE}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "DE"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -5.08 0)
-					(length 2.54)
-					(name "DI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -15.24 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 10.16 7.62 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 15.24 270)
-					(length 2.54)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Mechanical:MountingHole"
 			(pin_names
 				(offset 1.016)
@@ -4462,6 +4020,12 @@
 		(uuid "59792203-77d9-486e-b8f6-8637eaddb46e")
 	)
 	(junction
+		(at 157.48 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5c3a20f4-60b0-44e9-8a5e-cb7d77f6e635")
+	)
+	(junction
 		(at 114.3 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4526,6 +4090,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "946c5954-8bf8-4eca-8221-a170d2883991")
+	)
+	(junction
+		(at 156.21 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "998467a0-4e4d-4bef-99db-e5d71acbc578")
 	)
 	(junction
 		(at 114.3 49.53)
@@ -4642,8 +4212,20 @@
 		(uuid "fd64543d-bb05-44d1-8524-286019d714ee")
 	)
 	(no_connect
+		(at 227.33 119.38)
+		(uuid "06f3dc0a-0595-4664-907e-ac9639efd99c")
+	)
+	(no_connect
+		(at 166.37 111.76)
+		(uuid "0871f243-f82d-4965-807f-f806334b97e1")
+	)
+	(no_connect
 		(at 186.69 133.35)
 		(uuid "0c6251d2-14d7-4829-99aa-9a0e8d221ba9")
+	)
+	(no_connect
+		(at 166.37 135.89)
+		(uuid "187fea52-d192-482f-89ad-26d1ee319d2f")
 	)
 	(no_connect
 		(at 73.66 139.7)
@@ -4662,10 +4244,6 @@
 		(uuid "5dd0ea22-a8ac-4dbd-90f7-8a5ae585363e")
 	)
 	(no_connect
-		(at 227.33 124.46)
-		(uuid "5f3e23b7-17df-478a-bd33-eade5c7ce325")
-	)
-	(no_connect
 		(at 48.26 147.32)
 		(uuid "69fe19f5-2930-4782-a073-d8866328b851")
 	)
@@ -4674,8 +4252,8 @@
 		(uuid "70f677eb-d1a2-4404-aba3-c8cca6590382")
 	)
 	(no_connect
-		(at 227.33 134.62)
-		(uuid "7d735fd5-ed6d-4e85-b2bb-f0bd55444681")
+		(at 227.33 121.92)
+		(uuid "9a1bf617-cd89-4d56-894f-aa15a735eaa4")
 	)
 	(no_connect
 		(at 73.66 162.56)
@@ -4694,24 +4272,12 @@
 		(uuid "ce240d7a-4bf8-4305-8a40-331ed9582b0f")
 	)
 	(no_connect
-		(at 227.33 147.32)
-		(uuid "cf204721-1c2b-4199-9a7e-cd43af184e7c")
-	)
-	(no_connect
 		(at 186.69 109.22)
 		(uuid "f97c84fd-f1b3-4db1-bd2c-25c4e0120049")
 	)
 	(no_connect
-		(at 227.33 149.86)
-		(uuid "fad9715e-543b-43da-b1ac-5d66d8df8423")
-	)
-	(no_connect
 		(at 48.26 144.78)
 		(uuid "fdcc0059-2584-4a39-b1b6-d9cbb7cc54e9")
-	)
-	(no_connect
-		(at 227.33 137.16)
-		(uuid "ffc0a5f3-09eb-41c7-92df-f0e1e9c319ef")
 	)
 	(wire
 		(pts
@@ -4792,16 +4358,6 @@
 			(type default)
 		)
 		(uuid "085b293b-4495-4a6f-9934-70bc4387b32f")
-	)
-	(wire
-		(pts
-			(xy 166.37 115.57) (xy 163.83 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f332102-d157-4cb5-9778-57c9d2fe9a9f")
 	)
 	(wire
 		(pts
@@ -5085,6 +4641,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 133.35) (xy 158.75 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "388c452c-382f-491c-82f5-d3c94d3e1b9c")
+	)
+	(wire
+		(pts
 			(xy 160.02 68.58) (xy 160.02 76.2)
 		)
 		(stroke
@@ -5125,7 +4691,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 109.22) (xy 157.48 109.22)
+			(xy 154.94 109.22) (xy 156.21 109.22)
 		)
 		(stroke
 			(width 0)
@@ -5192,6 +4758,16 @@
 			(type default)
 		)
 		(uuid "54e9b35f-f85e-42f2-bbf0-7e28709392f3")
+	)
+	(wire
+		(pts
+			(xy 157.48 129.54) (xy 157.48 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55e9102c-60e3-4491-9e77-7ce4ba0414b0")
 	)
 	(wire
 		(pts
@@ -5302,16 +4878,6 @@
 			(type default)
 		)
 		(uuid "74f21ba9-ef1b-44b3-ace3-303c5b194467")
-	)
-	(wire
-		(pts
-			(xy 162.56 140.97) (xy 166.37 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "754b3221-5925-4dbb-81fd-f1ef01fbbf81")
 	)
 	(wire
 		(pts
@@ -5515,16 +5081,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 111.76) (xy 166.37 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c00035a-85fa-4962-8afe-2e0dd44f1eaf")
-	)
-	(wire
-		(pts
 			(xy 86.36 247.65) (xy 86.36 252.73)
 		)
 		(stroke
@@ -5552,6 +5108,16 @@
 			(type default)
 		)
 		(uuid "a6a51ce8-ff42-4842-8fb9-b507596039e2")
+	)
+	(wire
+		(pts
+			(xy 156.21 105.41) (xy 156.21 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6c894cc-9a8c-43a6-92f7-26336f2a7a0f")
 	)
 	(wire
 		(pts
@@ -5645,6 +5211,16 @@
 	)
 	(wire
 		(pts
+			(xy 209.55 135.89) (xy 209.55 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3815fd0-84b8-461a-9407-fb2cf5cc8761")
+	)
+	(wire
+		(pts
 			(xy 224.79 214.63) (xy 224.79 219.71)
 		)
 		(stroke
@@ -5672,6 +5248,16 @@
 			(type default)
 		)
 		(uuid "b9cd97e4-bab9-46ca-bf14-579ef2a9fbeb")
+	)
+	(wire
+		(pts
+			(xy 156.21 109.22) (xy 157.48 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "baa6d247-7ff6-44fe-bd55-b8b6307339d6")
 	)
 	(wire
 		(pts
@@ -5785,6 +5371,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 121.92) (xy 210.82 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caf03b17-678a-416b-a5f0-1192282a0f16")
+	)
+	(wire
+		(pts
 			(xy 236.22 267.97) (xy 236.22 264.16)
 		)
 		(stroke
@@ -5845,6 +5441,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 139.7) (xy 227.33 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cef67659-2664-4326-a856-01ca2d4a1139")
+	)
+	(wire
+		(pts
 			(xy 27.94 41.91) (xy 27.94 46.99)
 		)
 		(stroke
@@ -5855,13 +5461,23 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 133.35) (xy 158.75 133.35)
+			(xy 156.21 133.35) (xy 157.48 133.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d19fee96-9cf8-4518-8799-df02c0bbb835")
+	)
+	(wire
+		(pts
+			(xy 190.5 180.34) (xy 193.04 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d29f9f45-bab5-42ca-8a05-e3a1e129684a")
 	)
 	(wire
 		(pts
@@ -5885,13 +5501,13 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 140.97) (xy 166.37 135.89)
+			(xy 200.66 180.34) (xy 203.2 180.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d7807b1b-58e3-46ff-96c5-ec05835640f9")
+		(uuid "d50a0e13-0cd0-42d7-860e-555df3a66822")
 	)
 	(wire
 		(pts
@@ -5912,6 +5528,16 @@
 			(type default)
 		)
 		(uuid "d97ad548-5175-4c4e-b194-7df042ba5836")
+	)
+	(wire
+		(pts
+			(xy 218.44 124.46) (xy 227.33 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd39831e-fe9a-4319-803e-06b344592111")
 	)
 	(wire
 		(pts
@@ -6225,7 +5851,7 @@
 			)
 		)
 	)
-	(global_label "IO0"
+	(global_label "IO6"
 		(shape input)
 		(at 113.03 238.76 180)
 		(fields_autoplaced yes)
@@ -6238,6 +5864,30 @@
 		(uuid "167e4589-e5f7-41b6-b2ae-d6b16a0dac48")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 106.9 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "IO6"
+		(shape input)
+		(at 227.33 134.62 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "170a7f32-7d31-492a-a08c-3da4059a69c4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 221.2 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6297,19 +5947,19 @@
 			)
 		)
 	)
-	(global_label "IO0"
+	(global_label "boot"
 		(shape input)
-		(at 227.33 119.38 180)
+		(at 157.48 129.54 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "20572cab-bd6f-4667-8944-f626d5ceb15b")
+		(uuid "1e6c532b-5c32-4d56-b522-83fd7ad44bf9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 221.2 119.38 0)
+			(at 157.48 122.3821 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6317,13 +5967,13 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
-	(global_label "SCK"
+	(global_label "boot"
 		(shape input)
-		(at 162.56 140.97 180)
+		(at 227.33 142.24 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6331,9 +5981,9 @@
 			)
 			(justify right)
 		)
-		(uuid "254a1665-c932-4d77-96c9-73d1aacf7c0f")
+		(uuid "25511331-4fc3-489d-8256-2448a5a720f8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 155.8253 140.97 0)
+			(at 220.1721 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6417,19 +6067,19 @@
 			)
 		)
 	)
-	(global_label "SCK"
+	(global_label "3v3"
 		(shape input)
-		(at 227.33 142.24 180)
+		(at 210.82 121.92 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "30621d38-757e-43a8-a7d7-35569171db0c")
+		(uuid "31c638f1-e46e-4b03-9de0-b6e7b1be75cf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 220.5953 142.24 0)
+			(at 210.82 115.5482 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6437,7 +6087,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -6827,6 +6477,30 @@
 	)
 	(global_label "EN"
 		(shape input)
+		(at 156.21 105.41 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6f917bce-ea6a-4d11-9636-b23445ac32f2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.21 99.9453 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "EN"
+		(shape input)
 		(at 199.39 99.06 90)
 		(fields_autoplaced yes)
 		(effects
@@ -7113,7 +6787,7 @@
 			)
 		)
 	)
-	(global_label "IO1"
+	(global_label "IO7"
 		(shape input)
 		(at 25.4 243.84 180)
 		(fields_autoplaced yes)
@@ -7126,6 +6800,30 @@
 		(uuid "8e449422-317c-43f0-a13a-e7616ced28e5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 19.27 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 227.33 147.32 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8ea9259c-3e9e-4f75-9501-1c19e894f50d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 220.7767 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7233,30 +6931,6 @@
 			)
 		)
 	)
-	(global_label "EN"
-		(shape input)
-		(at 163.83 115.57 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9fd5672a-3469-42b4-918e-40d6b1821926")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 158.3653 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "gpb0"
 		(shape input)
 		(at 236.22 248.92 90)
@@ -7278,6 +6952,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "3v3"
+		(shape input)
+		(at 190.5 180.34 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a355d2d5-a2f2-447a-8a99-cee1076df7c4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 184.1282 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -7473,19 +7171,19 @@
 			)
 		)
 	)
-	(global_label "IO1"
+	(global_label "3v3"
 		(shape input)
-		(at 227.33 121.92 180)
+		(at 209.55 135.89 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "d6d33db6-371c-4d74-8d7b-b9f464e42cc4")
+		(uuid "d204b3fe-2961-4e77-84a7-788d3f64f188")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 221.2 121.92 0)
+			(at 209.55 129.5182 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7493,7 +7191,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -7547,7 +7245,7 @@
 	)
 	(global_label "VCC"
 		(shape input)
-		(at 22.86 20.32 180)
+		(at 22.86 22.86 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7555,9 +7253,9 @@
 			)
 			(justify right)
 		)
-		(uuid "ddc1474c-8aef-47da-b671-209ade92b9f8")
+		(uuid "df14ea34-897b-47e2-9e0e-9b3c0c503df7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 16.2462 20.32 0)
+			(at 16.2462 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7641,9 +7339,9 @@
 			)
 		)
 	)
-	(global_label "SDA"
+	(global_label "IO7"
 		(shape input)
-		(at 227.33 139.7 180)
+		(at 227.33 137.16 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7651,9 +7349,9 @@
 			)
 			(justify right)
 		)
-		(uuid "f51d914e-1668-446b-8640-ea1dcf723e08")
+		(uuid "ed288ec5-b72c-4714-8d2c-ee8883f680c0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 220.7767 139.7 0)
+			(at 221.2 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7726,6 +7424,30 @@
 		(uuid "fc341fc3-90f2-470d-b008-259adc21570f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 149.8382 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SCK"
+		(shape input)
+		(at 227.33 149.86 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fc4b0e4d-307b-4092-9b3b-2b8e007888cc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 220.5953 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8904,6 +8626,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 22.86 20.32 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0fbf3c7e-7b2e-4bd7-8561-5f38a2d73f67")
+		(property "Reference" "#PWR016"
+			(at 22.86 13.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 22.86 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 22.86 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 22.86 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b0e5464a-cda4-4dc2-a0fc-36e9f93eb8de")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 219.71 161.29 0)
 		(unit 1)
 		(body_style 1)
@@ -9304,6 +9104,86 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 196.85 180.34 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3b4df777-851f-422e-85c4-9370c8ce9211")
+		(property "Reference" "R25"
+			(at 196.85 173.99 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 196.85 176.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 196.85 182.118 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 196.85 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "830110cc-47b3-4c7e-8772-2e369416385b")
+		)
+		(pin "1"
+			(uuid "9bd15dba-e533-46a8-ac7f-ffa76af9c8eb")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -10613,7 +10493,7 @@
 				)
 			)
 		)
-		(property "Footprint" "desk:5973324507F"
+		(property "Footprint" "kicad_projects_library:5973324507F"
 			(at 207.01 67.64 0)
 			(hide yes)
 			(show_name no)
@@ -11620,6 +11500,172 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "desk:5973324507F")
+		(at 218.44 180.34 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "81a9ef2e-c5c6-4d98-a242-9973dddbbcdd")
+		(property "Reference" "LED2"
+			(at 210.82 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5973324507F"
+			(at 210.82 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kicad_projects_library:5973324507F"
+			(at 205.74 86.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" "https://s3-us-west-2.amazonaws.com/catsy.557/C18367A.pdf"
+			(at 205.74 -13.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" "Green 527nm LED Indication - Discrete 3V 0603 (1608 Metric)"
+			(at 218.44 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "0.677"
+			(at 205.74 -213.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer_Name" "Dialight"
+			(at 205.74 -313.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer_Part_Number" "5973324507F"
+			(at 205.74 -413.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Mouser Part Number" "645-5973324507F"
+			(at 205.74 -513.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Dialight/5973324507F?qs=gTYE2QTfZfRQvTQx8uApgw%3D%3D"
+			(at 205.74 -613.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 205.74 -713.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 205.74 -813.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "76f3761d-8514-4a8d-8d79-b7244c2486a4")
+		)
+		(pin "2"
+			(uuid "2d295d73-455d-4079-919d-6482e3ab3b99")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "LED2")
 					(unit 1)
 				)
 			)
@@ -12993,84 +13039,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 22.86 22.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b394d414-fe5f-4c4f-a198-f29c9a872dda")
-		(property "Reference" "#PWR016"
-			(at 22.86 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 22.86 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 22.86 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 22.86 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 22.86 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ab88f7fa-9ee3-4d2f-b815-82c47798e162")
-		)
-		(instances
-			(project "led_dimmer_new_design"
-				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 60.96 175.26 0)
 		(unit 1)
 		(body_style 1)
@@ -13469,6 +13437,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 214.63 124.46 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c8fb0904-fbcc-4c36-9134-ec4b1c41e828")
+		(property "Reference" "R27"
+			(at 214.63 128.524 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 214.63 126.746 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 214.63 122.682 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 214.63 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "adb34d6c-8b39-47d3-9f78-c65db4fc242f")
+		)
+		(pin "1"
+			(uuid "ba6c1167-edfd-4fd4-84d3-e55c8436b6ea")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 242.57 154.94 0)
 		(unit 1)
@@ -13619,106 +13666,6 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Interface_UART:MAX3485")
-		(at 283.21 190.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d122a3eb-a5ae-4295-9f11-51f81e76afd0")
-		(property "Reference" "U3"
-			(at 285.3533 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MAX3485"
-			(at 285.3533 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 283.21 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheets.maximintegrated.com/en/ds/MAX3483-MAX3491.pdf"
-			(at 283.21 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "True RS-485/RS-422, 10Mbps, Slew-Rate Limited, with low-power shutdown, with receiver/driver enable, 32 receiver drive capacitity, DIP-8 and SOIC-8"
-			(at 283.21 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2c97070f-0943-40f4-8970-52f7cc69380f")
-		)
-		(pin "4"
-			(uuid "9463e395-9eea-4848-9bd3-a9e5531bd695")
-		)
-		(pin "2"
-			(uuid "33e9ab5f-e607-4b89-bcb4-f8e684a95463")
-		)
-		(pin "3"
-			(uuid "56225f57-e49c-477e-af31-d1e99e5dc1ad")
-		)
-		(pin "5"
-			(uuid "0a491bdc-50a6-4b80-a236-aadf4e88da37")
-		)
-		(pin "7"
-			(uuid "e397eba5-3c68-4535-bf13-069264cc8c93")
-		)
-		(pin "8"
-			(uuid "bca852b1-0d4d-4aab-824e-97ea1fdfb431")
-		)
-		(pin "6"
-			(uuid "80c98ef3-e288-412a-9c23-a09ad03268d6")
-		)
-		(instances
-			(project "led_dimmer_new_design"
-				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -13879,6 +13826,85 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 213.36 139.7 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e236e81c-b455-40a1-bec1-447bf25d4028")
+		(property "Reference" "R26"
+			(at 213.36 135.636 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 213.36 137.414 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 213.36 141.478 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 213.36 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "139f146e-7495-4dcc-aeb0-3723c1634eda")
+		)
+		(pin "1"
+			(uuid "a4f3f881-6022-41c9-84b6-213ea5856d6e")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -14295,6 +14321,84 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 218.44 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ee24ba6b-9c3a-450b-8de8-02b6ad261ded")
+		(property "Reference" "#PWR022"
+			(at 218.44 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 218.44 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 218.44 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eeed2a30-555f-4424-ae2a-dbc6a86900ed")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
