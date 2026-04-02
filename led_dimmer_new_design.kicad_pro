@@ -657,7 +657,7 @@
         "uuid": "6f91a2da-107b-4a2c-b948-7083cc407ac3"
       }
     ],
-    "used_designators": "R17-24",
+    "used_designators": "R17-24,R28-29,#PWR23-24,LED3-4",
     "variants": []
   },
   "sheets": [

@@ -8951,7 +8951,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "470 Ohm"
 			(at 196.85 176.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10947,7 +10947,7 @@
 				)
 			)
 		)
-		(property "Value" "220ohm"
+		(property "Value" "220 Ohm"
 			(at 31.75 240.03 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11925,7 +11925,7 @@
 				)
 			)
 		)
-		(property "Value" "220ohm"
+		(property "Value" "220 Ohm"
 			(at 120.65 234.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12245,7 +12245,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "470 Ohm"
 			(at 198.12 157.48 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12799,7 +12799,7 @@
 				)
 			)
 		)
-		(property "Value" "100Ohm"
+		(property "Value" "100 Ohm"
 			(at 39.37 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13037,7 +13037,7 @@
 				)
 			)
 		)
-		(property "Value" "220ohm"
+		(property "Value" "220 Ohm"
 			(at 161.29 259.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13914,7 +13914,7 @@
 				)
 			)
 		)
-		(property "Value" "220ohm"
+		(property "Value" "220 Ohm"
 			(at 69.85 259.08 90)
 			(show_name no)
 			(do_not_autoplace no)
