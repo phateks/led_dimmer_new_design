@@ -3942,6 +3942,12 @@
 		(uuid "1708bcba-43c2-4994-a38d-5a14903a4b5a")
 	)
 	(junction
+		(at 166.37 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1c744af3-9d0d-4f46-8d2b-0f5278e7e804")
+	)
+	(junction
 		(at 123.19 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3964,6 +3970,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2dee566e-92c3-48b4-93b3-43ece720d9c2")
+	)
+	(junction
+		(at 224.79 227.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "310c077a-5f65-4f05-bb22-6bb7272928f6")
 	)
 	(junction
 		(at 86.36 270.51)
@@ -3996,12 +4008,6 @@
 		(uuid "4b6ad953-748c-47e3-822a-4efccb58628a")
 	)
 	(junction
-		(at 224.79 219.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "50fb438a-3d03-4bcc-90a7-c36f147b7f39")
-	)
-	(junction
 		(at 243.84 261.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4020,16 +4026,16 @@
 		(uuid "59792203-77d9-486e-b8f6-8637eaddb46e")
 	)
 	(junction
-		(at 157.48 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5c3a20f4-60b0-44e9-8a5e-cb7d77f6e635")
-	)
-	(junction
 		(at 114.3 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "635510ea-4946-4798-9855-ae3cb10287b4")
+	)
+	(junction
+		(at 229.87 222.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "66ce30de-4d3a-405f-ba81-92f781a3531b")
 	)
 	(junction
 		(at 238.76 256.54)
@@ -4048,6 +4054,24 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6886f153-1825-4822-8059-b67c62ed273a")
+	)
+	(junction
+		(at 165.1 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b9696a0-125d-4786-94aa-ebe1c12ec069")
+	)
+	(junction
+		(at 227.33 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6c3f1063-1c8c-4c1e-9e57-c824e8158132")
+	)
+	(junction
+		(at 232.41 219.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "74d0515c-e4b1-4d0b-8345-18ba13adfc22")
 	)
 	(junction
 		(at 48.26 170.18)
@@ -4080,22 +4104,10 @@
 		(uuid "90c07fd5-c0ba-4ac3-a1c3-7bfac8535243")
 	)
 	(junction
-		(at 232.41 227.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9235e0f3-5fcd-4ddc-832c-ca6d93e71009")
-	)
-	(junction
 		(at 160.02 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "946c5954-8bf8-4eca-8221-a170d2883991")
-	)
-	(junction
-		(at 156.21 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "998467a0-4e4d-4bef-99db-e5d71acbc578")
 	)
 	(junction
 		(at 114.3 49.53)
@@ -4114,12 +4126,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a9d9d5a1-a6c5-4a54-b767-786b90fed012")
-	)
-	(junction
-		(at 227.33 222.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a9e8cc30-9eb4-422e-8573-526be3b4f0bf")
 	)
 	(junction
 		(at 222.25 259.08)
@@ -4168,12 +4174,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e1b9c752-a844-44be-9f49-9d149805aa3e")
-	)
-	(junction
-		(at 229.87 224.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e404cde1-4525-4c12-bb4d-f998c18d7de5")
 	)
 	(junction
 		(at 31.75 67.31)
@@ -4361,6 +4361,26 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 224.79) (xy 236.22 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ad5ab9c-5c11-4847-871e-1c2da1359769")
+	)
+	(wire
+		(pts
+			(xy 165.1 109.22) (xy 166.37 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0db0f843-5b16-46d3-ad7d-3ef6fc7e94c0")
+	)
+	(wire
+		(pts
 			(xy 49.53 251.46) (xy 49.53 248.92)
 		)
 		(stroke
@@ -4451,6 +4471,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 214.63) (xy 227.33 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e6faca6-35a5-446c-a45e-226363625407")
+	)
+	(wire
+		(pts
 			(xy 237.49 95.25) (xy 248.92 95.25)
 		)
 		(stroke
@@ -4508,16 +4538,6 @@
 			(type default)
 		)
 		(uuid "2475d6ef-bd3b-4dca-9e8d-e80c86361a19")
-	)
-	(wire
-		(pts
-			(xy 220.98 219.71) (xy 224.79 219.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24c6767c-19d5-4bd8-98c3-991799c46756")
 	)
 	(wire
 		(pts
@@ -4641,7 +4661,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 133.35) (xy 158.75 133.35)
+			(xy 156.21 133.35) (xy 158.75 133.35)
 		)
 		(stroke
 			(width 0)
@@ -4681,26 +4701,6 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 227.33) (xy 236.22 227.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "428cf58c-eefa-4e88-91c4-7e45fb1112ba")
-	)
-	(wire
-		(pts
-			(xy 154.94 109.22) (xy 156.21 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "486d3180-0eb9-4a4a-a724-256ed5880c20")
-	)
-	(wire
-		(pts
 			(xy 44.45 41.91) (xy 44.45 49.53)
 		)
 		(stroke
@@ -4731,6 +4731,16 @@
 	)
 	(wire
 		(pts
+			(xy 229.87 222.25) (xy 236.22 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "511128fa-e21c-4935-9fd8-118d2098c3d1")
+	)
+	(wire
+		(pts
 			(xy 149.86 48.26) (xy 149.86 52.07)
 		)
 		(stroke
@@ -4758,16 +4768,6 @@
 			(type default)
 		)
 		(uuid "54e9b35f-f85e-42f2-bbf0-7e28709392f3")
-	)
-	(wire
-		(pts
-			(xy 157.48 129.54) (xy 157.48 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55e9102c-60e3-4491-9e77-7ce4ba0414b0")
 	)
 	(wire
 		(pts
@@ -4821,6 +4821,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 214.63) (xy 224.79 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "688514d0-f2ba-49a8-b583-e38503f4022b")
+	)
+	(wire
+		(pts
 			(xy 43.18 44.45) (xy 68.58 44.45)
 		)
 		(stroke
@@ -4871,6 +4881,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 128.27) (xy 166.37 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "724a0c94-431c-4b70-9b7f-e6e2b49234d1")
+	)
+	(wire
+		(pts
 			(xy 48.26 165.1) (xy 48.26 167.64)
 		)
 		(stroke
@@ -4908,6 +4928,16 @@
 			(type default)
 		)
 		(uuid "7e6e825a-0fc7-4b1e-abc4-4bed38805a82")
+	)
+	(wire
+		(pts
+			(xy 229.87 214.63) (xy 229.87 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ea3e5d2-c759-4e50-bd69-2946f269282f")
 	)
 	(wire
 		(pts
@@ -5011,17 +5041,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 109.22) (xy 166.37 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90aad6c7-30d5-4b03-bc0f-012bdb9681ea")
-	)
-	(wire
-		(pts
-			(xy 224.79 219.71) (xy 236.22 219.71)
+			(xy 220.98 219.71) (xy 232.41 219.71)
 		)
 		(stroke
 			(width 0)
@@ -5111,16 +5131,6 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 105.41) (xy 156.21 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6c894cc-9a8c-43a6-92f7-26336f2a7a0f")
-	)
-	(wire
-		(pts
 			(xy 166.37 270.51) (xy 181.61 270.51)
 		)
 		(stroke
@@ -5128,6 +5138,16 @@
 			(type default)
 		)
 		(uuid "a72dc1af-2238-485a-a59b-4febb3d7ac37")
+	)
+	(wire
+		(pts
+			(xy 232.41 219.71) (xy 236.22 219.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7734f7d-0a36-4931-b396-5dc6f2a911fb")
 	)
 	(wire
 		(pts
@@ -5161,13 +5181,13 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 214.63) (xy 227.33 222.25)
+			(xy 232.41 214.63) (xy 232.41 219.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "afed6851-adcc-4e34-b273-a35bbca3cd7e")
+		(uuid "afa3117a-79bf-4528-8186-832b86058ece")
 	)
 	(wire
 		(pts
@@ -5221,16 +5241,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 214.63) (xy 224.79 219.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b506b440-dff6-4b2d-806a-fc65e0130ec6")
-	)
-	(wire
-		(pts
 			(xy 236.22 254) (xy 248.92 254)
 		)
 		(stroke
@@ -5251,7 +5261,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 109.22) (xy 157.48 109.22)
+			(xy 154.94 109.22) (xy 157.48 109.22)
 		)
 		(stroke
 			(width 0)
@@ -5261,7 +5271,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 222.25) (xy 227.33 222.25)
+			(xy 220.98 222.25) (xy 229.87 222.25)
 		)
 		(stroke
 			(width 0)
@@ -5341,16 +5351,6 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 214.63) (xy 232.41 227.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7f5a5f0-7c84-4b0d-9bc3-7d0490c0d8d5")
-	)
-	(wire
-		(pts
 			(xy 242.57 102.87) (xy 242.57 109.22)
 		)
 		(stroke
@@ -5421,16 +5421,6 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 214.63) (xy 229.87 224.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd9782d5-8f15-4eda-ad8c-9ec74a0511d8")
-	)
-	(wire
-		(pts
 			(xy 27.94 67.31) (xy 31.75 67.31)
 		)
 		(stroke
@@ -5458,16 +5448,6 @@
 			(type default)
 		)
 		(uuid "cf7bb4d1-bc12-4699-9058-6feeb74ec6ae")
-	)
-	(wire
-		(pts
-			(xy 156.21 133.35) (xy 157.48 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d19fee96-9cf8-4518-8799-df02c0bbb835")
 	)
 	(wire
 		(pts
@@ -5558,16 +5538,6 @@
 			(type default)
 		)
 		(uuid "de7bac1e-0fc6-40ba-976e-0f677e6a47be")
-	)
-	(wire
-		(pts
-			(xy 227.33 222.25) (xy 236.22 222.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dece4833-b921-4565-9601-5a105c8d136d")
 	)
 	(wire
 		(pts
@@ -5671,17 +5641,17 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 224.79) (xy 229.87 224.79)
+			(xy 165.1 102.87) (xy 165.1 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ec3a1d64-1e1f-460d-a658-cc5f42029c09")
+		(uuid "ec2af5e8-ef0f-48cc-b4b8-0aa006f25cb8")
 	)
 	(wire
 		(pts
-			(xy 229.87 224.79) (xy 236.22 224.79)
+			(xy 220.98 224.79) (xy 227.33 224.79)
 		)
 		(stroke
 			(width 0)
@@ -5751,6 +5721,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 227.33) (xy 236.22 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faf46909-1189-4c9b-b2cd-906100bf1931")
+	)
+	(wire
+		(pts
 			(xy 125.73 238.76) (xy 133.35 238.76)
 		)
 		(stroke
@@ -5761,7 +5741,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 227.33) (xy 232.41 227.33)
+			(xy 220.98 227.33) (xy 224.79 227.33)
 		)
 		(stroke
 			(width 0)
@@ -5779,30 +5759,6 @@
 		)
 		(uuid "ffc53c5c-1e66-441a-b359-715cbd43c6e8")
 	)
-	(global_label "gpa1"
-		(shape input)
-		(at 229.87 214.63 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "05f1688d-a72a-4042-9f6d-6fc8b219a205")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 229.87 206.9883 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "gpa2"
 		(shape input)
 		(at 73.66 134.62 0)
@@ -5816,6 +5772,30 @@
 		(uuid "06fe4a3c-1939-48af-8a89-3add24f19904")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 81.3017 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "gpb1"
+		(shape input)
+		(at 238.76 248.92 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "07e3a2eb-1646-4ad0-a116-3f2c7fa58870")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 238.76 241.2783 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5949,7 +5929,7 @@
 	)
 	(global_label "boot"
 		(shape input)
-		(at 157.48 129.54 90)
+		(at 166.37 128.27 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5959,7 +5939,7 @@
 		)
 		(uuid "1e6c532b-5c32-4d56-b522-83fd7ad44bf9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 157.48 122.3821 90)
+			(at 166.37 121.1121 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6115,30 +6095,6 @@
 			)
 		)
 	)
-	(global_label "gpa0"
-		(shape input)
-		(at 232.41 214.63 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3ccec47e-440c-4a5a-a4e3-7a0ea39a963e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 232.41 206.9883 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "gpb1"
 		(shape input)
 		(at 73.66 154.94 0)
@@ -6211,9 +6167,9 @@
 			)
 		)
 	)
-	(global_label "gpb3"
+	(global_label "gpb2"
 		(shape input)
-		(at 243.84 248.92 90)
+		(at 241.3 248.92 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6221,9 +6177,9 @@
 			)
 			(justify left)
 		)
-		(uuid "4ff9a928-922c-4c92-bac2-18c072f658d1")
+		(uuid "511565a8-f4d3-4346-80d6-49edf08dee87")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 243.84 241.2783 90)
+			(at 241.3 241.2783 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6248,6 +6204,30 @@
 		(uuid "51e11e6a-53d5-40f1-a305-613a4fb7a2fc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 163.83 38.1385 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "gpa0"
+		(shape input)
+		(at 232.41 214.63 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5b64f730-7c9f-4fb9-9de6-d4f489bbbfe6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 232.41 206.9883 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6477,30 +6457,6 @@
 	)
 	(global_label "EN"
 		(shape input)
-		(at 156.21 105.41 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6f917bce-ea6a-4d11-9636-b23445ac32f2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 156.21 99.9453 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "EN"
-		(shape input)
 		(at 199.39 99.06 90)
 		(fields_autoplaced yes)
 		(effects
@@ -6691,30 +6647,6 @@
 			)
 		)
 	)
-	(global_label "gpb2"
-		(shape input)
-		(at 241.3 248.92 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "84afbd80-f30a-4003-a08c-75fcc74026d0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 241.3 241.2783 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "gpa3"
 		(shape input)
 		(at 73.66 137.16 0)
@@ -6728,30 +6660,6 @@
 		(uuid "866ca74d-8c78-43b4-962f-f0b09a95e15c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 81.3017 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "gpa3"
-		(shape input)
-		(at 224.79 214.63 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "887a8097-5a44-4d33-abcd-c14e0b4ac867")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 224.79 206.9883 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6883,6 +6791,30 @@
 			)
 		)
 	)
+	(global_label "gpa1"
+		(shape input)
+		(at 229.87 214.63 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9062b35c-f617-4589-a66a-fb0def7f925f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.87 206.9883 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "IO5"
 		(shape input)
 		(at 227.33 132.08 180)
@@ -6928,30 +6860,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "gpb0"
-		(shape input)
-		(at 236.22 248.92 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a2dc646a-c3da-4e1e-8cb6-106fe39c2f7b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 236.22 241.2783 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -7024,6 +6932,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "gpa3"
+		(shape input)
+		(at 224.79 214.63 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b01703bf-de6f-46da-9852-6efec7605a76")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 224.79 206.9883 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -7123,9 +7055,9 @@
 			)
 		)
 	)
-	(global_label "gpb1"
+	(global_label "gpb0"
 		(shape input)
-		(at 238.76 248.92 90)
+		(at 236.22 248.92 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7133,9 +7065,33 @@
 			)
 			(justify left)
 		)
-		(uuid "c2f48a6c-90ed-4fa4-9cd3-aed32d23359c")
+		(uuid "c0c22469-33f5-4725-9e6f-e554932366bd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.76 241.2783 90)
+			(at 236.22 241.2783 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "EN"
+		(shape input)
+		(at 165.1 102.87 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c74bcf04-91ba-441b-b20c-8dabc84d0d65")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 165.1 97.4053 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7195,9 +7151,9 @@
 			)
 		)
 	)
-	(global_label "gpa2"
+	(global_label "gpb3"
 		(shape input)
-		(at 227.33 214.63 90)
+		(at 243.84 248.92 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7205,9 +7161,9 @@
 			)
 			(justify left)
 		)
-		(uuid "d715edd0-d0d1-44c3-a952-6f715111e2e2")
+		(uuid "d5bdb9ec-0143-4144-8d0e-859d9954b98f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 227.33 206.9883 90)
+			(at 243.84 241.2783 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7328,6 +7284,30 @@
 		(uuid "e3090a2a-148a-4938-a047-2061bc7298c2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 81.3017 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "gpa2"
+		(shape input)
+		(at 227.33 214.63 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e673f097-e0e2-476d-9f87-570e506167b7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 227.33 206.9883 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8781,86 +8761,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 228.6 254 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "21bc2446-ea5b-4a64-a718-79449e9c1e1e")
-		(property "Reference" "R21"
-			(at 228.6 247.65 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 228.6 250.19 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 228.6 255.778 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 228.6 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fcb43220-dba8-4594-b113-1c8362171d09")
-		)
-		(pin "1"
-			(uuid "162ac1e4-12fa-44af-ad83-bed44f5e3dee")
-		)
-		(instances
-			(project "led_dimmer_new_design"
-				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "R21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Screw_Terminal_01x05")
 		(at 241.3 224.79 0)
 		(unit 1)
@@ -8946,86 +8846,6 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 217.17 219.71 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "39102de1-e2f7-4bfc-9142-5f998ce77cc5")
-		(property "Reference" "R17"
-			(at 217.17 213.36 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 217.17 215.9 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 217.17 221.488 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 217.17 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 217.17 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2616386c-6dc2-4844-aabc-61876fe269ec")
-		)
-		(pin "1"
-			(uuid "b87ad098-3f09-4b07-80d7-276d437c6784")
-		)
-		(instances
-			(project "led_dimmer_new_design"
-				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -9184,6 +9004,86 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 228.6 261.62 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3efdd3c2-d0c6-4ec2-b673-fa9faaac75a3")
+		(property "Reference" "R20"
+			(at 228.6 255.27 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 228.6 257.81 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 228.6 263.398 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 228.6 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e27485e0-540e-4fa7-a21b-db7a1f1e6ced")
+		)
+		(pin "1"
+			(uuid "68916748-bf1c-4c84-a8f9-3af11549f460")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -9431,166 +9331,6 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 228.6 256.54 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5038337a-92e0-4c00-bc25-5a7a53f6a165")
-		(property "Reference" "R22"
-			(at 228.6 250.19 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 228.6 252.73 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 228.6 258.318 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 228.6 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "31352995-774e-4f99-a504-6d462d52a759")
-		)
-		(pin "1"
-			(uuid "4a94b856-430a-45cd-9411-f707e93fdb7d")
-		)
-		(instances
-			(project "led_dimmer_new_design"
-				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "R22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 228.6 259.08 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5885534a-21e8-4850-a6bb-3f62e9512b5e")
-		(property "Reference" "R23"
-			(at 228.6 252.73 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 228.6 255.27 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 228.6 260.858 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 259.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 228.6 259.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fdfe6abb-baab-4980-a99f-9852741e92ab")
-		)
-		(pin "1"
-			(uuid "294bea4a-239e-4513-af2a-53a00ec1a7d0")
-		)
-		(instances
-			(project "led_dimmer_new_design"
-				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -10162,86 +9902,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 217.17 227.33 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "66290cca-10db-48b2-86ad-6ef87641f0a9")
-		(property "Reference" "R20"
-			(at 217.17 220.98 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 217.17 223.52 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 217.17 229.108 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 217.17 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 217.17 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b2b129c4-03cb-42f4-beaa-cff2604f40ad")
-		)
-		(pin "1"
-			(uuid "40c037d8-6aa9-4bb1-b520-df5daeefcaf0")
-		)
-		(instances
-			(project "led_dimmer_new_design"
-				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "R20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "living_led_controller:XAL6060-472MEC")
 		(at 127 52.07 0)
 		(unit 1)
@@ -10622,6 +10282,86 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "LED1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 217.17 224.79 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6eb47b61-fdbd-468c-9132-0ee9001333d4")
+		(property "Reference" "R23"
+			(at 217.17 231.14 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 217.17 228.6 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 217.17 223.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 217.17 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "133983b0-65f5-4ef8-8cc2-33be8ec71e18")
+		)
+		(pin "1"
+			(uuid "809d6056-207b-434f-9300-ab59acd0007c")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -11266,6 +11006,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 228.6 256.54 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7f14adc3-51e1-4bc6-ad98-5770302e9562")
+		(property "Reference" "R18"
+			(at 228.6 250.19 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 228.6 252.73 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 228.6 258.318 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 228.6 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1937afc4-833f-4dab-9747-96a0a32914ca")
+		)
+		(pin "1"
+			(uuid "333c1f0d-3ed4-48f5-95d8-a3ed923523ac")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 248.92 99.06 0)
 		(unit 1)
@@ -11342,86 +11162,6 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 228.6 261.62 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "80d282f3-1830-4120-92da-a0e1fe15c3fc")
-		(property "Reference" "R24"
-			(at 228.6 255.27 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 228.6 257.81 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 228.6 263.398 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 228.6 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6047a5d9-7406-4cd8-b652-1ab76490aeb0")
-		)
-		(pin "1"
-			(uuid "cbc1b490-326a-4924-a1f0-07f30ec814d4")
-		)
-		(instances
-			(project "led_dimmer_new_design"
-				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -11844,6 +11584,166 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 217.17 227.33 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8598cf5e-dcf0-4af4-acb9-93cea7237acc")
+		(property "Reference" "R24"
+			(at 217.17 233.68 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 217.17 231.14 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 217.17 225.552 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 217.17 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b1a2e27f-7f8f-4923-8688-c64a70f32c59")
+		)
+		(pin "1"
+			(uuid "c69d31fe-e830-4923-8927-839d92fd48a4")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 217.17 222.25 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "87008bc6-aa2a-4a80-819c-4b2c519b7dd2")
+		(property "Reference" "R22"
+			(at 217.17 228.6 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 217.17 226.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 217.17 220.472 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 217.17 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "98e42fbe-4cf5-4ec3-90d7-dcb552fd9577")
+		)
+		(pin "1"
+			(uuid "c301a845-e2fc-484f-a785-564b2f9bdb79")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 161.29 109.22 270)
 		(unit 1)
 		(body_style 1)
@@ -12078,86 +11978,6 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 217.17 222.25 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "913a34ac-7195-496a-a34b-f442366dda82")
-		(property "Reference" "R18"
-			(at 217.17 215.9 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 217.17 218.44 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 217.17 224.028 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 217.17 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 217.17 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "17a224ff-0460-42fe-aee5-fafd51ebc42a")
-		)
-		(pin "1"
-			(uuid "08d3e3db-f77e-4757-b08e-4b062db0b40c")
-		)
-		(instances
-			(project "led_dimmer_new_design"
-				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -12641,7 +12461,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 217.17 224.79 90)
+		(at 217.17 219.71 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12650,9 +12470,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ad0ef1d7-33d3-4ea8-8e80-7b9a32f588cf")
-		(property "Reference" "R19"
-			(at 217.17 218.44 90)
+		(uuid "ad76cdcb-b495-4847-b215-fce024ccbdd5")
+		(property "Reference" "R21"
+			(at 217.17 226.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12662,7 +12482,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 217.17 220.98 90)
+			(at 217.17 223.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12672,7 +12492,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 217.17 226.568 90)
+			(at 217.17 217.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12683,7 +12503,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 224.79 0)
+			(at 217.17 219.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12694,7 +12514,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 217.17 224.79 0)
+			(at 217.17 219.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12705,15 +12525,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "f58f827a-020d-4591-8b05-bc3393c2224c")
+			(uuid "f045179f-fec6-46a2-b8d4-adecbae2b0fc")
 		)
 		(pin "1"
-			(uuid "8d43a3dd-4b90-404d-bafe-47b5cc681a5e")
+			(uuid "3371c4d1-a604-4392-9627-69d77d618d91")
 		)
 		(instances
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "R19")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -13032,6 +12852,86 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 228.6 254 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bd303434-f65f-424b-aea3-5cbb03773e17")
+		(property "Reference" "R17"
+			(at 228.6 247.65 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 228.6 250.19 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 228.6 255.778 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 228.6 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8b855372-3d0e-4d56-b6de-e80c830e6765")
+		)
+		(pin "1"
+			(uuid "57005f69-a6ce-4fa8-8721-78baed0adbff")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -15033,6 +14933,86 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 228.6 259.08 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ffa7d9ec-69ae-4fc0-9d9c-79a06372c124")
+		(property "Reference" "R19"
+			(at 228.6 252.73 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 228.6 255.27 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 228.6 260.858 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 228.6 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "16246f06-c74c-4a66-9d8e-9e71550f082c")
+		)
+		(pin "1"
+			(uuid "d9999feb-38ce-4219-9847-325fd202c6fe")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "R19")
 					(unit 1)
 				)
 			)
