@@ -2834,445 +2834,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RF_Module:ESP32-C3-WROOM-02"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -12.192 21.336 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "ESP32-C3-WROOM-02"
-				(at 12.192 21.336 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "RF_Module:ESP32-C3-WROOM-02"
-				(at 0 0.635 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-c3-wroom-02_datasheet_en.pdf"
-				(at 0 0.635 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "802.11 b/g/n Wi­Fi and Bluetooth 5 module, ESP32­C3 SoC, RISC­V microprocessor, On-board antenna"
-				(at 0 0.635 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "esp32 espressif WiFi Bluetooth LE"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "ESP32?C3*WROOM?02*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "ESP32-C3-WROOM-02_1_1"
-				(rectangle
-					(start -12.7 20.32)
-					(end 12.7 -20.32)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin power_in line
-					(at 0 22.86 270)
-					(length 2.54)
-					(name "3V3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -15.24 17.78 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 2.54 0)
-					(length 2.54)
-					(name "IO4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 0 0)
-					(length 2.54)
-					(name "IO5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -2.54 0)
-					(length 2.54)
-					(name "IO6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -5.08 0)
-					(length 2.54)
-					(name "IO7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -7.62 0)
-					(length 2.54)
-					(name "IO8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -10.16 0)
-					(length 2.54)
-					(name "IO9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -22.86 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -12.7 0)
-					(length 2.54)
-					(name "IO10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 17.78 180)
-					(length 2.54)
-					(name "IO20/RXD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 15.24 180)
-					(length 2.54)
-					(name "IO21/TXD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -15.24 0)
-					(length 2.54)
-					(name "IO18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -17.78 0)
-					(length 2.54)
-					(name "IO19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 5.08 0)
-					(length 2.54)
-					(name "IO3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 7.62 0)
-					(length 2.54)
-					(name "IO2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 10.16 0)
-					(length 2.54)
-					(name "IO1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 12.7 0)
-					(length 2.54)
-					(name "IO0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -22.86 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Regulator_Linear:AP2112K-3.3"
 			(pin_names
 				(offset 0.254)
@@ -3743,357 +3304,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "desk:AOD4184A"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 11.43 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "AOD4184A"
-				(at 11.43 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "desk:AOD4185"
-				(at 11.43 -98.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://www.arrow.com/en/products/aod4184a/alpha-and-omega-semiconductor"
-				(at 11.43 -198.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" "Trans MOSFET N-CH 40V 50A 3-Pin(2+Tab) DPAK"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Height" "2.4"
-				(at 11.43 -398.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Name" "Alpha & Omega Semiconductors"
-				(at 11.43 -498.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Part_Number" "AOD4184A"
-				(at 11.43 -598.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Part Number" ""
-				(at 11.43 -698.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Price/Stock" ""
-				(at 11.43 -798.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Part Number" "AOD4184A"
-				(at 11.43 -898.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/aod4184a/alpha-and-omega-semiconductor?utm_currency=USD&region=nac"
-				(at 11.43 -998.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "AOD4184A_1_1"
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 5.08) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 5.588) (xy 5.842 4.572)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 2.54) (xy 6.858 3.048) (xy 6.858 2.032) (xy 5.842 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 2.032) (xy 5.842 3.048)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 0) (xy 7.62 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 -0.508) (xy 5.842 0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 6.35 2.54)
-					(radius 3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 5.842 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 7.62 7.62)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 5.842 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 7.62 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 10.16 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4850,6 +4060,1005 @@
 						)
 					)
 					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "kicad_projects_library:ESP32-C3-WROOM-02-N4"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "IC"
+				(at 29.21 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "ESP32-C3-WROOM-02-N4"
+				(at 29.21 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "desk:ESP32C3WROOM02N4"
+				(at 29.21 -94.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.ch/datasheet/2/891/Espressif_ESP32_C3_WROOM_02-2006871.pdf"
+				(at 29.21 -194.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "WiFi Modules (802.11) (Engineering Samples) SMD module, ESP32-C3, 4MB SPI flash, PCB antenna, -40 C +85 C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "3.35"
+				(at 29.21 -394.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Name" "Espressif Systems"
+				(at 29.21 -494.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Part_Number" "ESP32-C3-WROOM-02-N4"
+				(at 29.21 -594.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Part Number" "356-ESP32C3WROOM02N4"
+				(at 29.21 -694.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Espressif-Systems/ESP32-C3-WROOM-02-N4?qs=stqOd1AaK7%2FqjTZKEOgfUg%3D%3D"
+				(at 29.21 -794.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Part Number" ""
+				(at 29.21 -894.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Price/Stock" ""
+				(at 29.21 -994.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(symbol "ESP32-C3-WROOM-02-N4_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 27.94 -35.56)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "IO4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "IO5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 0)
+					(length 5.08)
+					(name "IO6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -12.7 0)
+					(length 5.08)
+					(name "IO7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -15.24 0)
+					(length 5.08)
+					(name "IO8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -17.78 0)
+					(length 5.08)
+					(name "IO9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -20.32 0)
+					(length 5.08)
+					(name "GND_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -22.86 0)
+					(length 5.08)
+					(name "IO10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -25.4 0)
+					(length 5.08)
+					(name "RXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -27.94 0)
+					(length 5.08)
+					(name "TXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 0)
+					(length 5.08)
+					(name "IO18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -33.02 0)
+					(length 5.08)
+					(name "IO19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 0 180)
+					(length 5.08)
+					(name "IO3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -2.54 180)
+					(length 5.08)
+					(name "IO2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -5.08 180)
+					(length 5.08)
+					(name "IO1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -7.62 180)
+					(length 5.08)
+					(name "IO0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -10.16 180)
+					(length 5.08)
+					(name "GND_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -12.7 180)
+					(length 5.08)
+					(name "GND_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -15.24 180)
+					(length 5.08)
+					(name "GND_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -17.78 180)
+					(length 5.08)
+					(name "GND_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -20.32 180)
+					(length 5.08)
+					(name "GND_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -22.86 180)
+					(length 5.08)
+					(name "GND_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -25.4 180)
+					(length 5.08)
+					(name "GND_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -27.94 180)
+					(length 5.08)
+					(name "GND_9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -30.48 180)
+					(length 5.08)
+					(name "GND_10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "kicad_projects_library:IRLR7843TRPBF"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 11.43 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "IRLR7843TRPBF"
+				(at 11.43 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "kicad_projects_library:FDD4685F085"
+				(at 11.43 -98.73 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IRLR7843-DataSheet-v01_01-EN.pdf?fileId=5546d462533600a40153566de53526d8"
+				(at 11.43 -198.73 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "N-Channel 30 V 161A (Tc) 140W (Tc) Surface Mount TO-252AA (DPAK)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "2.52"
+				(at 11.43 -398.73 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Name" "Infineon"
+				(at 11.43 -498.73 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Part_Number" "IRLR7843TRPBF"
+				(at 11.43 -598.73 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Part Number" "942-IRLR7843TRPBF"
+				(at 11.43 -698.73 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Infineon-Technologies/IRLR7843TRPBF?qs=Z8%252BeY1k3TIIgO44qG7em9Q%3D%3D"
+				(at 11.43 -798.73 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Part Number" "IRLR7843TRPBF"
+				(at 11.43 -898.73 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/irlr7843trpbf/infineon-technologies-ag?region=nac"
+				(at 11.43 -998.73 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(symbol "IRLR7843TRPBF_1_1"
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 5.08) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 5.588) (xy 5.842 4.572)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 2.54) (xy 6.858 3.048) (xy 6.858 2.032) (xy 5.842 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 2.032) (xy 5.842 3.048)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 0) (xy 7.62 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 -0.508) (xy 5.842 0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 6.35 2.54)
+					(radius 3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 5.842 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 2.54) (xy 5.842 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 2.54) (xy 7.62 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 10.16 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5695,11 +5904,11 @@
 		(uuid "553c396c-f831-44be-9210-3f0f4dcf4d7a")
 	)
 	(rectangle
-		(start 236.22 73.66)
-		(end 302.26 116.84)
+		(start 285.75 55.88)
+		(end 403.86 189.23)
 		(stroke
-			(width 0)
-			(type default)
+			(width 0.0254)
+			(type solid)
 		)
 		(fill
 			(type none)
@@ -5804,9 +6013,9 @@
 		)
 		(uuid "2868e870-7469-46f9-9f07-40cebf4702e3")
 	)
-	(text "Programming"
+	(text "Programming USB / UART"
 		(exclude_from_sim no)
-		(at 251.714 77.47 0)
+		(at 313.182 59.69 0)
 		(effects
 			(font
 				(face "KiCad Font")
@@ -5845,7 +6054,7 @@
 	)
 	(text "I2C"
 		(exclude_from_sim no)
-		(at 180.34 48.768 0)
+		(at 171.704 45.974 0)
 		(effects
 			(font
 				(face "KiCad Font")
@@ -5909,6 +6118,18 @@
 		(uuid "ee8ece29-eb1c-447d-af12-708e84958361")
 	)
 	(junction
+		(at 162.56 170.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "015389e8-93e2-4a00-ae50-c7a384ba1a15")
+	)
+	(junction
+		(at 134.62 182.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0198ec17-33f1-4184-8295-d7105fffd276")
+	)
+	(junction
 		(at 38.1 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5945,6 +6166,12 @@
 		(uuid "1d8a11d5-490c-4675-92ec-4259b099deba")
 	)
 	(junction
+		(at 321.31 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e0db5a4-9cc3-4c5c-a1e0-73351fc60f5b")
+	)
+	(junction
 		(at 38.1 201.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5969,10 +6196,34 @@
 		(uuid "287fe534-3d7e-498d-b4c0-f8d127fcea84")
 	)
 	(junction
+		(at 134.62 200.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "38206fa1-ea75-4711-932c-818e2fdc75eb")
+	)
+	(junction
 		(at 25.4 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3aebe9ff-e53f-465e-a068-8917e0c32461")
+	)
+	(junction
+		(at 134.62 195.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e85331e-3e72-473c-b5d7-d5e0b213e232")
+	)
+	(junction
+		(at 134.62 187.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "421f8d44-d790-4cba-9d80-45d17d949a47")
+	)
+	(junction
+		(at 148.59 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "499cfda7-bdf0-4c62-8f38-12892ff17c9f")
 	)
 	(junction
 		(at 67.31 222.25)
@@ -5993,12 +6244,6 @@
 		(uuid "605c7ec4-8b26-4479-9237-2296fed91ffc")
 	)
 	(junction
-		(at 148.59 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "60648471-850f-40fe-9b46-f94101c30bce")
-	)
-	(junction
 		(at 231.14 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6011,7 +6256,7 @@
 		(uuid "61a62d9c-4ac9-4fb3-8f7a-110197d7903d")
 	)
 	(junction
-		(at 381 179.07)
+		(at 369.57 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "65607a71-e76d-4964-9a1a-2f47459c4c1e")
@@ -6027,12 +6272,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "67e8309c-2dc6-43f7-b0ed-92070b14099e")
-	)
-	(junction
-		(at 165.1 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "697835c3-165e-4e4a-9236-8d17add79b94")
 	)
 	(junction
 		(at 40.64 158.75)
@@ -6059,13 +6298,7 @@
 		(uuid "7b4d3564-5631-4f8f-823e-d606d3975133")
 	)
 	(junction
-		(at 102.87 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7d0b8dec-d41d-4009-8005-948c68054688")
-	)
-	(junction
-		(at 339.09 232.41)
+		(at 327.66 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "80ff123a-0fc8-4459-b3d7-f0b6ba9c0ff0")
@@ -6077,10 +6310,22 @@
 		(uuid "83cf67f6-44bc-451c-b6b0-a9f721ce6e29")
 	)
 	(junction
+		(at 102.87 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "884b49e1-f5f5-4b00-afa1-108bd02c8422")
+	)
+	(junction
 		(at 19.05 214.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "93da26ad-6dff-4b3e-97c9-8e095d973a4f")
+	)
+	(junction
+		(at 134.62 193.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9747c61e-db42-4bf4-a2bd-cfb5ecf9ba19")
 	)
 	(junction
 		(at 173.99 125.73)
@@ -6095,13 +6340,25 @@
 		(uuid "9ecab5bc-85f9-43c0-acb5-e970cffece75")
 	)
 	(junction
+		(at 101.6 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a8c74212-7409-4b0f-bcab-f881ce02cb46")
+	)
+	(junction
 		(at 107.95 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a9d9d5a1-a6c5-4a54-b767-786b90fed012")
 	)
 	(junction
-		(at 359.41 179.07)
+		(at 134.62 198.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa9eae10-85e8-46f3-beaf-3cada90e805d")
+	)
+	(junction
+		(at 347.98 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aaf5d0fb-7600-4bda-bf9c-079e92bdb3b4")
@@ -6143,13 +6400,19 @@
 		(uuid "bd94b068-cf7c-46f5-9a14-4afda0d410ab")
 	)
 	(junction
+		(at 144.78 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bdb0b44c-3fde-4e00-8cdc-f0506f7988a4")
+	)
+	(junction
 		(at 39.37 204.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bfeadfaf-045c-4260-9329-1c20e01258a1")
 	)
 	(junction
-		(at 355.6 179.07)
+		(at 344.17 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bffd4f53-bb64-4caf-b3b2-4bca27dc61fd")
@@ -6161,16 +6424,22 @@
 		(uuid "c1f7eed1-13fa-46b2-aafd-bbfce76f0e48")
 	)
 	(junction
+		(at 134.62 185.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c388dd58-fa78-4f5d-8708-0a83e3cf5c81")
+	)
+	(junction
 		(at 143.51 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c553aebb-91ec-487b-8a3f-4f12391b8427")
 	)
 	(junction
-		(at 101.6 118.11)
+		(at 321.31 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c556fdd8-f040-4acd-98ef-74e4589ce5b3")
+		(uuid "c6ad40b0-1f11-4d07-b142-b5c5577b56ea")
 	)
 	(junction
 		(at 39.37 214.63)
@@ -6185,12 +6454,6 @@
 		(uuid "ceb47afd-46fc-4dd8-8b76-008534deaa2d")
 	)
 	(junction
-		(at 166.37 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cfdf2f88-0cea-4f1b-acbc-90dacd40192d")
-	)
-	(junction
 		(at 39.37 207.01)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6201,12 +6464,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d0b65cae-6ac4-4719-a710-6e0db3b4478d")
-	)
-	(junction
-		(at 331.47 210.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d3817947-2802-4bad-aeb7-f3acd8325df3")
 	)
 	(junction
 		(at 245.11 31.75)
@@ -6221,16 +6478,22 @@
 		(uuid "d85a845d-fa83-4e7e-b3ec-336a4b8c22a1")
 	)
 	(junction
+		(at 166.37 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d85c5359-31d6-4627-ae1e-f6ecc0bb1e8e")
+	)
+	(junction
 		(at 231.14 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d912973e-c7b4-44f5-9ba1-a7b56aa5f761")
 	)
 	(junction
-		(at 331.47 208.28)
+		(at 134.62 190.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "dad702dc-801d-4f55-a703-c634c8880777")
+		(uuid "e299e0f8-4568-476e-ad99-2e163763fcc4")
 	)
 	(junction
 		(at 40.64 100.33)
@@ -6293,7 +6556,7 @@
 		(uuid "f991072b-1231-4451-853b-9c45aa7fc07b")
 	)
 	(junction
-		(at 153.67 182.88)
+		(at 168.91 177.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f9c66ccb-0891-40d8-9268-f1375ec401f9")
@@ -6305,19 +6568,13 @@
 		(uuid "fb569326-c89a-4c05-bcf7-89d72395c982")
 	)
 	(junction
-		(at 148.59 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fbc35dc7-120b-4de4-978b-dbcb64c43e91")
-	)
-	(junction
 		(at 53.34 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fca0b984-9314-41a1-94f6-1711a5ef04c8")
 	)
 	(no_connect
-		(at 353.06 203.2)
+		(at 341.63 147.32)
 		(uuid "360b3fea-a03c-4cca-a4ef-0f95b0ea6402")
 	)
 	(no_connect
@@ -6341,11 +6598,7 @@
 		(uuid "69fe19f5-2930-4782-a073-d8866328b851")
 	)
 	(no_connect
-		(at 101.6 180.34)
-		(uuid "70f677eb-d1a2-4404-aba3-c8cca6590382")
-	)
-	(no_connect
-		(at 330.2 223.52)
+		(at 318.77 167.64)
 		(uuid "8a1d482f-82d8-4d22-9d05-8e4b67e33c66")
 	)
 	(no_connect
@@ -6361,11 +6614,15 @@
 		(uuid "c08c8913-72fb-4cb1-ba43-688be06e769c")
 	)
 	(no_connect
+		(at 134.62 170.18)
+		(uuid "c85bf9af-79ef-487a-94e0-163cacdaca7f")
+	)
+	(no_connect
 		(at 27.94 133.35)
 		(uuid "ce240d7a-4bf8-4305-8a40-331ed9582b0f")
 	)
 	(no_connect
-		(at 330.2 220.98)
+		(at 318.77 165.1)
 		(uuid "e351d774-f6d4-4006-bb67-d5caf323a097")
 	)
 	(no_connect
@@ -6462,13 +6719,23 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 157.48) (xy 148.59 160.02)
+			(xy 148.59 161.29) (xy 162.56 161.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "07ee91b6-7dec-4b8a-a992-a35fc99e846e")
+		(uuid "072339e5-46d5-466c-9e2d-fbdcb52e9c0b")
+	)
+	(wire
+		(pts
+			(xy 101.6 161.29) (xy 101.6 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "072d0cfb-0a05-4a90-9fe9-713df4f17683")
 	)
 	(wire
 		(pts
@@ -6489,6 +6756,16 @@
 			(type default)
 		)
 		(uuid "085b293b-4495-4a6f-9934-70bc4387b32f")
+	)
+	(wire
+		(pts
+			(xy 134.62 185.42) (xy 134.62 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09f046e0-d6e4-40bb-ae5d-f9d51b45f56b")
 	)
 	(wire
 		(pts
@@ -6532,16 +6809,6 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 175.26) (xy 153.67 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "129c3091-dfcf-48c3-97c3-8dbf2b433186")
-	)
-	(wire
-		(pts
 			(xy 21.59 212.09) (xy 19.05 212.09)
 		)
 		(stroke
@@ -6562,7 +6829,7 @@
 	)
 	(wire
 		(pts
-			(xy 331.47 205.74) (xy 331.47 208.28)
+			(xy 321.31 149.86) (xy 321.31 152.4)
 		)
 		(stroke
 			(width 0)
@@ -6582,7 +6849,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 205.74) (xy 331.47 205.74)
+			(xy 318.77 149.86) (xy 321.31 149.86)
 		)
 		(stroke
 			(width 0)
@@ -6672,7 +6939,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 175.26) (xy 148.59 175.26)
+			(xy 157.48 170.18) (xy 162.56 170.18)
 		)
 		(stroke
 			(width 0)
@@ -6712,6 +6979,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 198.12) (xy 134.62 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "266fd8dd-0015-42f9-90bf-87c8ed431e05")
+	)
+	(wire
+		(pts
 			(xy 143.51 43.18) (xy 146.05 43.18)
 		)
 		(stroke
@@ -6722,6 +6999,26 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 161.29) (xy 144.78 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2997bad7-cd0d-4892-9e65-d44cfa26ef17")
+	)
+	(wire
+		(pts
+			(xy 321.31 154.94) (xy 336.55 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29d4928a-64d6-42b1-b1e0-9e3d3d952116")
+	)
+	(wire
+		(pts
 			(xy 25.4 58.42) (xy 25.4 60.96)
 		)
 		(stroke
@@ -6729,6 +7026,16 @@
 			(type default)
 		)
 		(uuid "2a664f31-b5a6-450e-9f7e-c89834e37581")
+	)
+	(wire
+		(pts
+			(xy 162.56 170.18) (xy 168.91 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a8e3f7f-b2f0-4cc7-898b-731ac870af88")
 	)
 	(wire
 		(pts
@@ -6802,7 +7109,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 200.66) (xy 336.55 200.66)
+			(xy 318.77 144.78) (xy 325.12 144.78)
 		)
 		(stroke
 			(width 0)
@@ -6889,6 +7196,36 @@
 			(type default)
 		)
 		(uuid "3f268b5d-f61e-4af0-9ea3-0f74efbb5b6f")
+	)
+	(wire
+		(pts
+			(xy 134.62 195.58) (xy 134.62 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fb95354-d483-4258-ad6c-20526b35c858")
+	)
+	(wire
+		(pts
+			(xy 134.62 190.5) (xy 134.62 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43a27ede-37bf-460b-9f49-2592ffb9101a")
+	)
+	(wire
+		(pts
+			(xy 162.56 170.18) (xy 162.56 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "486c632f-ae4c-41fb-8a01-1328933e640a")
 	)
 	(wire
 		(pts
@@ -6992,6 +7329,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 172.72) (xy 137.16 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58bcf434-0b7a-460c-b827-90bc3491cb5c")
+	)
+	(wire
+		(pts
 			(xy 241.3 31.75) (xy 245.11 31.75)
 		)
 		(stroke
@@ -7012,7 +7359,7 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 109.22) (xy 265.43 109.22)
+			(xy 312.42 91.44) (xy 314.96 91.44)
 		)
 		(stroke
 			(width 0)
@@ -7082,7 +7429,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 182.88) (xy 153.67 182.88)
+			(xy 157.48 177.8) (xy 168.91 177.8)
 		)
 		(stroke
 			(width 0)
@@ -7152,7 +7499,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 162.56) (xy 116.84 160.02)
+			(xy 101.6 161.29) (xy 144.78 161.29)
 		)
 		(stroke
 			(width 0)
@@ -7162,7 +7509,7 @@
 	)
 	(wire
 		(pts
-			(xy 341.63 198.12) (xy 341.63 224.79)
+			(xy 330.2 142.24) (xy 330.2 168.91)
 		)
 		(stroke
 			(width 0)
@@ -7192,17 +7539,7 @@
 	)
 	(wire
 		(pts
-			(xy 331.47 208.28) (xy 347.98 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "710764cd-c187-4df0-9cf5-6047457bdc7f")
-	)
-	(wire
-		(pts
-			(xy 153.67 182.88) (xy 153.67 186.69)
+			(xy 168.91 177.8) (xy 168.91 181.61)
 		)
 		(stroke
 			(width 0)
@@ -7222,7 +7559,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 213.36) (xy 331.47 213.36)
+			(xy 318.77 157.48) (xy 321.31 157.48)
 		)
 		(stroke
 			(width 0)
@@ -7252,7 +7589,7 @@
 	)
 	(wire
 		(pts
-			(xy 336.55 200.66) (xy 336.55 224.79)
+			(xy 325.12 144.78) (xy 325.12 168.91)
 		)
 		(stroke
 			(width 0)
@@ -7262,13 +7599,23 @@
 	)
 	(wire
 		(pts
-			(xy 336.55 193.04) (xy 330.2 193.04)
+			(xy 325.12 137.16) (xy 318.77 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "79637576-269d-4899-861e-bae9253c579c")
+	)
+	(wire
+		(pts
+			(xy 321.31 152.4) (xy 336.55 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79f3b3f9-0200-4d83-867c-0bcc4b005577")
 	)
 	(wire
 		(pts
@@ -7302,6 +7649,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 157.48) (xy 148.59 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8019c2e3-752a-43b3-a66f-6b9772dcfd2e")
+	)
+	(wire
+		(pts
 			(xy 269.24 34.29) (xy 269.24 40.64)
 		)
 		(stroke
@@ -7312,13 +7669,23 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 92.71) (xy 264.16 92.71)
+			(xy 311.15 74.93) (xy 313.69 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "820d903e-1bca-4aad-8bd3-a271f814de34")
+	)
+	(wire
+		(pts
+			(xy 90.17 185.42) (xy 101.6 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "827cde9f-e63f-4120-b555-75b30a8701d2")
 	)
 	(wire
 		(pts
@@ -7329,6 +7696,16 @@
 			(type default)
 		)
 		(uuid "8452d6be-94ed-4053-925a-8d5825b2c3f5")
+	)
+	(wire
+		(pts
+			(xy 134.62 193.04) (xy 134.62 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8603d566-76e2-4a85-9c05-627858363fda")
 	)
 	(wire
 		(pts
@@ -7382,6 +7759,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 168.91) (xy 90.17 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fb18d8b-68ef-4107-abbe-c05a1fc74238")
+	)
+	(wire
+		(pts
 			(xy 29.21 201.93) (xy 38.1 201.93)
 		)
 		(stroke
@@ -7412,13 +7799,23 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 109.22) (xy 255.27 109.22)
+			(xy 302.26 91.44) (xy 304.8 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "972d32b6-6899-4aca-91db-475610ed858c")
+	)
+	(wire
+		(pts
+			(xy 134.62 200.66) (xy 134.62 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "976a1d75-ac41-4ae0-ad16-0c6d4eab8933")
 	)
 	(wire
 		(pts
@@ -7452,13 +7849,33 @@
 	)
 	(wire
 		(pts
-			(xy 331.47 213.36) (xy 331.47 210.82)
+			(xy 321.31 157.48) (xy 321.31 154.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "995b2a21-d7a6-4a58-91a2-06364a92579e")
+	)
+	(wire
+		(pts
+			(xy 134.62 180.34) (xy 134.62 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9acae8cd-c4e5-4459-bffb-f6103e0f7c49")
+	)
+	(wire
+		(pts
+			(xy 134.62 187.96) (xy 134.62 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b83d153-6435-432e-b4fd-cf6f9d41f28e")
 	)
 	(wire
 		(pts
@@ -7482,7 +7899,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 92.71) (xy 254 92.71)
+			(xy 300.99 74.93) (xy 303.53 74.93)
 		)
 		(stroke
 			(width 0)
@@ -7509,16 +7926,6 @@
 			(type default)
 		)
 		(uuid "a2e57c9b-df65-4267-82e7-b309ea418d1d")
-	)
-	(wire
-		(pts
-			(xy 116.84 160.02) (xy 148.59 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a4149ca1-30a7-416d-bb0b-4ad8bacdac85")
 	)
 	(wire
 		(pts
@@ -7602,7 +8009,7 @@
 	)
 	(wire
 		(pts
-			(xy 336.55 232.41) (xy 339.09 232.41)
+			(xy 325.12 176.53) (xy 327.66 176.53)
 		)
 		(stroke
 			(width 0)
@@ -7622,23 +8029,23 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 232.41) (xy 341.63 232.41)
+			(xy 144.78 161.29) (xy 148.59 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9e8815c-351f-4848-bcb2-8cc3dfa95434")
+	)
+	(wire
+		(pts
+			(xy 327.66 176.53) (xy 330.2 176.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "aa24b9bf-4e86-4c63-a3da-d2cd942a4d9f")
-	)
-	(wire
-		(pts
-			(xy 331.47 210.82) (xy 347.98 210.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "add21be3-ac0a-4aa2-8f37-a5005b9a09db")
 	)
 	(wire
 		(pts
@@ -7652,17 +8059,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 118.11) (xy 158.75 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b069813a-bdc3-43b0-8abc-059bd8ef62c2")
-	)
-	(wire
-		(pts
-			(xy 361.95 181.61) (xy 359.41 181.61)
+			(xy 350.52 125.73) (xy 347.98 125.73)
 		)
 		(stroke
 			(width 0)
@@ -7712,16 +8109,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 189.23) (xy 83.82 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3815fd0-84b8-461a-9407-fb2cf5cc8761")
-	)
-	(wire
-		(pts
 			(xy 231.14 31.75) (xy 233.68 31.75)
 		)
 		(stroke
@@ -7739,6 +8126,16 @@
 			(type default)
 		)
 		(uuid "b9cd97e4-bab9-46ca-bf14-579ef2a9fbeb")
+	)
+	(wire
+		(pts
+			(xy 90.17 176.53) (xy 90.17 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb8e2fc3-af8e-4386-be64-9f86f4aec3ef")
 	)
 	(wire
 		(pts
@@ -7812,7 +8209,7 @@
 	)
 	(wire
 		(pts
-			(xy 396.24 177.8) (xy 396.24 179.07)
+			(xy 384.81 121.92) (xy 384.81 123.19)
 		)
 		(stroke
 			(width 0)
@@ -7852,7 +8249,7 @@
 	)
 	(wire
 		(pts
-			(xy 336.55 179.07) (xy 355.6 179.07)
+			(xy 325.12 123.19) (xy 344.17 123.19)
 		)
 		(stroke
 			(width 0)
@@ -7862,17 +8259,17 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 175.26) (xy 85.09 177.8)
+			(xy 90.17 161.29) (xy 101.6 161.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "caf03b17-678a-416b-a5f0-1192282a0f16")
+		(uuid "cabd9b16-5abf-4381-97f3-69e72ee22eb7")
 	)
 	(wire
 		(pts
-			(xy 355.6 179.07) (xy 359.41 179.07)
+			(xy 344.17 123.19) (xy 347.98 123.19)
 		)
 		(stroke
 			(width 0)
@@ -7932,7 +8329,7 @@
 	)
 	(wire
 		(pts
-			(xy 396.24 179.07) (xy 381 179.07)
+			(xy 384.81 123.19) (xy 369.57 123.19)
 		)
 		(stroke
 			(width 0)
@@ -7942,23 +8339,13 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 179.07) (xy 361.95 179.07)
+			(xy 347.98 123.19) (xy 350.52 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ceddfb99-ea9f-40ef-8985-8b9dc45eade9")
-	)
-	(wire
-		(pts
-			(xy 91.44 193.04) (xy 101.6 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cef67659-2664-4326-a856-01ca2d4a1139")
 	)
 	(wire
 		(pts
@@ -8022,7 +8409,17 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 208.28) (xy 331.47 208.28)
+			(xy 101.6 190.5) (xy 134.62 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d77ee62c-1a17-45be-a13f-6e35b875c58f")
+	)
+	(wire
+		(pts
+			(xy 318.77 152.4) (xy 321.31 152.4)
 		)
 		(stroke
 			(width 0)
@@ -8032,7 +8429,7 @@
 	)
 	(wire
 		(pts
-			(xy 336.55 179.07) (xy 336.55 181.61)
+			(xy 325.12 123.19) (xy 325.12 125.73)
 		)
 		(stroke
 			(width 0)
@@ -8052,7 +8449,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 210.82) (xy 331.47 210.82)
+			(xy 318.77 154.94) (xy 321.31 154.94)
 		)
 		(stroke
 			(width 0)
@@ -8062,23 +8459,13 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 181.61) (xy 359.41 179.07)
+			(xy 347.98 125.73) (xy 347.98 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "db921657-0d41-40fd-9073-0fc10bc7c61a")
-	)
-	(wire
-		(pts
-			(xy 92.71 177.8) (xy 101.6 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd39831e-fe9a-4319-803e-06b344592111")
 	)
 	(wire
 		(pts
@@ -8142,7 +8529,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 198.12) (xy 341.63 198.12)
+			(xy 318.77 142.24) (xy 330.2 142.24)
 		)
 		(stroke
 			(width 0)
@@ -8182,13 +8569,23 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 232.41) (xy 339.09 234.95)
+			(xy 327.66 176.53) (xy 327.66 179.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "eb70e8d2-e2fd-4c27-8a7c-0c5a430cc8c8")
+	)
+	(wire
+		(pts
+			(xy 134.62 182.88) (xy 134.62 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec4220d0-5588-48f1-95b1-7d97f6983570")
 	)
 	(wire
 		(pts
@@ -8202,7 +8599,7 @@
 	)
 	(wire
 		(pts
-			(xy 377.19 179.07) (xy 381 179.07)
+			(xy 365.76 123.19) (xy 369.57 123.19)
 		)
 		(stroke
 			(width 0)
@@ -8219,16 +8616,6 @@
 			(type default)
 		)
 		(uuid "f4638b77-58a3-4384-975b-8f37413d9908")
-	)
-	(wire
-		(pts
-			(xy 97.79 118.11) (xy 101.6 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f48da346-ac6d-4782-9435-1c97d490e66d")
 	)
 	(wire
 		(pts
@@ -8249,16 +8636,6 @@
 			(type default)
 		)
 		(uuid "f6b38328-845c-4a81-a60f-15cd208d2b16")
-	)
-	(wire
-		(pts
-			(xy 148.59 160.02) (xy 148.59 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8b0e603-305c-4964-aee3-4a15bc55f3b3")
 	)
 	(wire
 		(pts
@@ -8292,7 +8669,7 @@
 	)
 	(wire
 		(pts
-			(xy 336.55 189.23) (xy 336.55 193.04)
+			(xy 325.12 133.35) (xy 325.12 137.16)
 		)
 		(stroke
 			(width 0)
@@ -8346,7 +8723,7 @@
 	)
 	(global_label "USB_D-"
 		(shape bidirectional)
-		(at 358.14 208.28 0)
+		(at 346.71 152.4 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8356,7 +8733,7 @@
 		)
 		(uuid "029a49e0-1587-484a-9106-cad393de8d8d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 369.8565 208.28 0)
+			(at 358.4265 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8365,6 +8742,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "gpa3"
+		(shape input)
+		(at 27.94 140.97 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "032a8b59-47ac-41ec-9416-a10efa2adde6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 20.2983 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -8394,7 +8795,7 @@
 	)
 	(global_label "3v3"
 		(shape input)
-		(at 396.24 177.8 90)
+		(at 384.81 121.92 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8404,7 +8805,7 @@
 		)
 		(uuid "085054f6-c458-4939-9d0b-64b3797455f2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 396.24 171.4282 90)
+			(at 384.81 115.5482 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8416,7 +8817,7 @@
 			)
 		)
 	)
-	(global_label "gpa2"
+	(global_label "gpa1"
 		(shape input)
 		(at 27.94 146.05 180)
 		(fields_autoplaced yes)
@@ -8426,7 +8827,7 @@
 			)
 			(justify right)
 		)
-		(uuid "12c3f29f-7d43-43c7-a5f6-9af99088785a")
+		(uuid "099c963d-c593-4cc6-91e6-53ca6fc958c3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 20.2983 146.05 0)
 			(hide yes)
@@ -8488,33 +8889,9 @@
 			)
 		)
 	)
-	(global_label "IO6"
-		(shape input)
-		(at 101.6 187.96 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "170a7f32-7d31-492a-a08c-3da4059a69c4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 95.47 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "TX"
 		(shape input)
-		(at 294.64 100.33 0)
+		(at 344.17 82.55 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8524,7 +8901,7 @@
 		)
 		(uuid "174711d8-a015-42af-b053-79a307fffbd1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 299.8023 100.33 0)
+			(at 349.3323 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8560,9 +8937,9 @@
 			)
 		)
 	)
-	(global_label "boot"
+	(global_label "status"
 		(shape input)
-		(at 101.6 195.58 180)
+		(at 101.6 193.04 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8570,9 +8947,9 @@
 			)
 			(justify right)
 		)
-		(uuid "25511331-4fc3-489d-8256-2448a5a720f8")
+		(uuid "221360d1-8bfe-4e5d-a148-fbcaca8910e5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 94.4421 195.58 0)
+			(at 92.8092 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8581,6 +8958,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape bidirectional)
+		(at 134.62 177.8 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "24a69b68-8d2c-41de-98ae-ffc2c2738a43")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.2846 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -8656,19 +9057,19 @@
 			)
 		)
 	)
-	(global_label "3v3"
+	(global_label "gpa0"
 		(shape input)
-		(at 85.09 175.26 90)
+		(at 27.94 148.59 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "31c638f1-e46e-4b03-9de0-b6e7b1be75cf")
+		(uuid "36c12d2a-1109-4ba9-9447-cfa1183df8aa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 85.09 168.8882 90)
+			(at 20.2983 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8676,7 +9077,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -8704,9 +9105,9 @@
 			)
 		)
 	)
-	(global_label "gpb1"
-		(shape input)
-		(at 27.94 123.19 180)
+	(global_label "RX"
+		(shape bidirectional)
+		(at 101.6 195.58 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8714,9 +9115,9 @@
 			)
 			(justify right)
 		)
-		(uuid "44eb2f6d-ed14-44fb-b6b4-6b150c496567")
+		(uuid "49f8477b-b04d-460a-b9a2-fb5067e0db48")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.2983 123.19 0)
+			(at 95.024 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8728,19 +9129,19 @@
 			)
 		)
 	)
-	(global_label "RX"
+	(global_label "IO7"
 		(shape input)
-		(at 132.08 167.64 0)
+		(at 101.6 182.88 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "49f8477b-b04d-460a-b9a2-fb5067e0db48")
+		(uuid "4bfeb87b-76d0-4a09-934b-953e1faa4190")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.5447 167.64 0)
+			(at 95.47 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8748,7 +9149,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -8800,30 +9201,6 @@
 			)
 		)
 	)
-	(global_label "gpa3"
-		(shape input)
-		(at 27.94 148.59 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "51555a28-7019-43c8-9885-43ca3db0bd5a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.2983 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "FB{slash}VOUT"
 		(shape input)
 		(at 146.05 40.64 90)
@@ -8848,9 +9225,9 @@
 			)
 		)
 	)
-	(global_label "gpa1"
+	(global_label "gpb2"
 		(shape input)
-		(at 27.94 143.51 180)
+		(at 27.94 123.19 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8858,9 +9235,9 @@
 			)
 			(justify right)
 		)
-		(uuid "525e1153-3c63-4de8-a8b8-ca9564bcaa16")
+		(uuid "59c0275d-319b-4396-aa88-0702d8aed953")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.2983 143.51 0)
+			(at 20.2983 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8920,7 +9297,7 @@
 			)
 		)
 	)
-	(global_label "SCK"
+	(global_label "EN"
 		(shape input)
 		(at 101.6 172.72 180)
 		(fields_autoplaced yes)
@@ -8930,9 +9307,33 @@
 			)
 			(justify right)
 		)
-		(uuid "666a141d-df67-4196-a7d1-6cd59f9cc2b8")
+		(uuid "6333fa56-04d0-4c45-bac1-20d4a4fe3f35")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 94.8653 172.72 0)
+			(at 96.1353 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "gpb0"
+		(shape input)
+		(at 27.94 118.11 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "680ee919-8500-4297-928e-76f50a8270ef")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 20.2983 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8946,7 +9347,7 @@
 	)
 	(global_label "RX"
 		(shape input)
-		(at 252.73 109.22 180)
+		(at 302.26 91.44 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8956,7 +9357,7 @@
 		)
 		(uuid "6a0267a9-2a76-464c-821f-1aef068a4b55")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 247.2653 109.22 0)
+			(at 296.7953 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8992,30 +9393,6 @@
 			)
 		)
 	)
-	(global_label "EN"
-		(shape input)
-		(at 101.6 167.64 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6c3c1dbd-0e87-45fe-b643-8a39b9a1174f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.1353 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "USB_D-"
 		(shape bidirectional)
 		(at 101.6 200.66 180)
@@ -9040,33 +9417,9 @@
 			)
 		)
 	)
-	(global_label "IO4"
-		(shape input)
-		(at 101.6 182.88 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6ccdb877-c62d-4565-9191-575936a577c9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 95.47 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "3v3"
 		(shape input)
-		(at 294.64 97.79 0)
+		(at 344.17 80.01 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9076,7 +9429,7 @@
 		)
 		(uuid "6d21b9d0-7535-451c-8962-fa0de984afc8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 301.0118 97.79 0)
+			(at 350.5418 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9160,30 +9513,6 @@
 			)
 		)
 	)
-	(global_label "EN"
-		(shape input)
-		(at 158.75 156.21 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "74b05719-f89b-4fea-bbab-1e2c1a1b02fe")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 158.75 150.7453 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "3v3"
 		(shape input)
 		(at 54.61 43.18 180)
@@ -9197,6 +9526,54 @@
 		(uuid "760b3ed7-73a6-46ea-91d3-72bb94e9e7aa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 48.2382 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "IO6"
+		(shape input)
+		(at 101.6 180.34 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "767e8af2-c3cf-4250-a59e-63189c1aa186")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.47 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "gpb3"
+		(shape input)
+		(at 27.94 125.73 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "79f2e893-2529-4861-ad24-d10d28e1d75b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 20.2983 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9280,54 +9657,6 @@
 			)
 		)
 	)
-	(global_label "gpb2"
-		(shape input)
-		(at 27.94 120.65 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "809a3c15-38d4-47c2-8fb2-e4989459cf2a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.2983 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "gpa0"
-		(shape input)
-		(at 27.94 140.97 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "817f753b-e30f-479c-8006-58295828b2c7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.2983 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "Dim2"
 		(shape input)
 		(at 173.99 101.6 90)
@@ -9402,7 +9731,7 @@
 	)
 	(global_label "TX"
 		(shape input)
-		(at 251.46 92.71 180)
+		(at 300.99 74.93 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9412,7 +9741,31 @@
 		)
 		(uuid "8d13d6b6-eba3-4748-95e9-c821d6694194")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 246.2977 92.71 0)
+			(at 295.8277 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "gpb1"
+		(shape input)
+		(at 27.94 120.65 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8dbf11db-e96f-4f1d-bf31-73c9eecee008")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 20.2983 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9522,7 +9875,7 @@
 	)
 	(global_label "USB_D+"
 		(shape bidirectional)
-		(at 358.14 210.82 0)
+		(at 346.71 154.94 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9532,7 +9885,7 @@
 		)
 		(uuid "92807865-7505-49a5-8aea-f95ae915d1da")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 369.8565 210.82 0)
+			(at 358.4265 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9541,30 +9894,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "IO5"
-		(shape input)
-		(at 101.6 185.42 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "94704127-6aa8-4173-8df7-34ddc4cdf592")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 95.47 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -9616,30 +9945,6 @@
 			)
 		)
 	)
-	(global_label "SDA"
-		(shape input)
-		(at 101.6 175.26 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a4a3f39e-cbd5-41ee-bff0-815f2f7d2323")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 95.0467 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "gpa3"
 		(shape input)
 		(at 30.48 196.85 90)
@@ -9653,6 +9958,30 @@
 		(uuid "b01703bf-de6f-46da-9852-6efec7605a76")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.48 189.2083 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCK"
+		(shape bidirectional)
+		(at 134.62 175.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b055c37c-162a-4c24-be40-258f63723631")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.466 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9738,7 +10067,7 @@
 	)
 	(global_label "RX"
 		(shape input)
-		(at 294.64 102.87 0)
+		(at 344.17 85.09 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9748,7 +10077,7 @@
 		)
 		(uuid "bcb339db-8eb9-41ef-b6e3-4f7d7fdfa210")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 300.1047 102.87 0)
+			(at 349.6347 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9773,30 +10102,6 @@
 		(uuid "bce82f5f-8737-4fd9-b322-964daa46a7e8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 177.8 110.7538 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "status"
-		(shape input)
-		(at 101.6 198.12 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "be221c09-4ef8-470e-a7be-b379fe3370ed")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.8092 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9853,30 +10158,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "3v3"
-		(shape input)
-		(at 83.82 189.23 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d204b3fe-2961-4e77-84a7-788d3f64f188")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.82 182.8582 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -9952,6 +10233,54 @@
 			)
 		)
 	)
+	(global_label "IO4"
+		(shape input)
+		(at 101.6 175.26 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d83361c6-2a0a-4d1d-9458-923198f51015")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.47 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "IO5"
+		(shape input)
+		(at 101.6 177.8 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d8ca2774-37b5-4f33-94f5-a650e74568da")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.47 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "boot"
 		(shape input)
 		(at 226.06 54.61 180)
@@ -10001,32 +10330,8 @@
 		)
 	)
 	(global_label "TX"
-		(shape input)
-		(at 132.08 170.18 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e0697c23-3526-41f5-8681-62ff8d7baef0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.2423 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "gpb0"
-		(shape input)
-		(at 27.94 125.73 180)
+		(shape bidirectional)
+		(at 101.6 198.12 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10034,9 +10339,9 @@
 			)
 			(justify right)
 		)
-		(uuid "e3090a2a-148a-4938-a047-2061bc7298c2")
+		(uuid "e0697c23-3526-41f5-8681-62ff8d7baef0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.2983 125.73 0)
+			(at 95.3264 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10072,9 +10377,9 @@
 			)
 		)
 	)
-	(global_label "IO7"
+	(global_label "boot"
 		(shape input)
-		(at 101.6 190.5 180)
+		(at 101.6 187.96 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10082,9 +10387,9 @@
 			)
 			(justify right)
 		)
-		(uuid "ed288ec5-b72c-4714-8d2c-ee8883f680c0")
+		(uuid "e86fc67d-a859-471f-9aba-b2f2e3e11995")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 95.47 190.5 0)
+			(at 94.4421 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10096,9 +10401,9 @@
 			)
 		)
 	)
-	(global_label "gpb3"
+	(global_label "gpa2"
 		(shape input)
-		(at 27.94 118.11 180)
+		(at 27.94 143.51 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10106,9 +10411,9 @@
 			)
 			(justify right)
 		)
-		(uuid "f9d8e59a-9575-4777-844e-006595a64e29")
+		(uuid "f6473984-a648-4398-9781-f14fa1a071a6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.2983 118.11 0)
+			(at 20.2983 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10563,7 +10868,7 @@
 	)
 	(symbol
 		(lib_id "desk:5973324507F")
-		(at 280.67 109.22 180)
+		(at 330.2 91.44 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10574,7 +10879,7 @@
 		(fields_autoplaced yes)
 		(uuid "09281358-a296-4920-b4f9-ebb1f7655639")
 		(property "Reference" "LED4"
-			(at 273.05 101.6 0)
+			(at 322.58 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10584,7 +10889,7 @@
 			)
 		)
 		(property "Value" "5973324507F"
-			(at 273.05 104.14 0)
+			(at 322.58 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10594,7 +10899,7 @@
 			)
 		)
 		(property "Footprint" "kicad_projects_library:5973324507F"
-			(at 267.97 15.57 0)
+			(at 317.5 -2.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10606,7 +10911,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3-us-west-2.amazonaws.com/catsy.557/C18367A.pdf"
-			(at 267.97 -84.43 0)
+			(at 317.5 -102.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10618,7 +10923,7 @@
 			)
 		)
 		(property "Description" "Green 527nm LED Indication - Discrete 3V 0603 (1608 Metric)"
-			(at 280.67 109.22 0)
+			(at 330.2 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10629,7 +10934,7 @@
 			)
 		)
 		(property "Height" "0.677"
-			(at 267.97 -284.43 0)
+			(at 317.5 -302.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10641,7 +10946,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Dialight"
-			(at 267.97 -384.43 0)
+			(at 317.5 -402.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10653,7 +10958,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "5973324507F"
-			(at 267.97 -484.43 0)
+			(at 317.5 -502.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10665,7 +10970,7 @@
 			)
 		)
 		(property "Mouser Part Number" "645-5973324507F"
-			(at 267.97 -584.43 0)
+			(at 317.5 -602.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10677,7 +10982,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Dialight/5973324507F?qs=gTYE2QTfZfRQvTQx8uApgw%3D%3D"
-			(at 267.97 -684.43 0)
+			(at 317.5 -702.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10689,7 +10994,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 267.97 -784.43 0)
+			(at 317.5 -802.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10701,7 +11006,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 267.97 -884.43 0)
+			(at 317.5 -902.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10916,84 +11221,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 158.75 163.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "09f42221-1934-49c0-850f-a146abe03b6e")
-		(property "Reference" "#PWR019"
-			(at 158.75 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 158.75 168.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 158.75 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 158.75 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 158.75 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bf252153-4fa9-49a7-a7b2-32a6a5a87b51")
-		)
-		(instances
-			(project "led_dimmer_new_design"
-				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 269.24 40.64 0)
 		(unit 1)
 		(body_style 1)
@@ -11065,178 +11292,6 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "desk:AOD4184A")
-		(at 166.37 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0eba2f16-8bb2-4fad-9c2a-86d36245b04f")
-		(property "Reference" "Q3"
-			(at 177.8 114.2999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "AOD4184A"
-			(at 177.8 116.8399 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "desk:AOD4185"
-			(at 177.8 216.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.arrow.com/en/products/aod4184a/alpha-and-omega-semiconductor"
-			(at 177.8 316.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Trans MOSFET N-CH 40V 50A 3-Pin(2+Tab) DPAK"
-			(at 166.37 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "2.4"
-			(at 177.8 516.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Alpha & Omega Semiconductors"
-			(at 177.8 616.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "AOD4184A"
-			(at 177.8 716.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 177.8 816.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 177.8 916.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "AOD4184A"
-			(at 177.8 1016.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/aod4184a/alpha-and-omega-semiconductor?utm_currency=USD&region=nac"
-			(at 177.8 1116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "1"
-			(uuid "a3b44b2e-670f-41f8-89b2-b4b039302550")
-		)
-		(pin "2"
-			(uuid "880fd613-4c95-415e-b2a7-3f1579ed1c91")
-		)
-		(pin "3"
-			(uuid "09334edb-4065-4f01-a7ce-ce71133f7d35")
-		)
-		(instances
-			(project "led_dimmer_new_design"
-				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "Q3")
 					(unit 1)
 				)
 			)
@@ -11555,7 +11610,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 355.6 186.69 0)
+		(at 344.17 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11566,7 +11621,7 @@
 		(fields_autoplaced yes)
 		(uuid "11df6fb2-e72e-4ab2-b08e-771a9c188366")
 		(property "Reference" "#PWR032"
-			(at 355.6 193.04 0)
+			(at 344.17 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11577,7 +11632,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 355.6 191.77 0)
+			(at 344.17 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11587,7 +11642,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 355.6 186.69 0)
+			(at 344.17 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11598,7 +11653,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355.6 186.69 0)
+			(at 344.17 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11609,7 +11664,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 355.6 186.69 0)
+			(at 344.17 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11633,7 +11688,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 341.63 228.6 180)
+		(at 330.2 172.72 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11644,7 +11699,7 @@
 		(fields_autoplaced yes)
 		(uuid "187f0576-e2c3-4d3f-8683-913bc62a644d")
 		(property "Reference" "R33"
-			(at 344.17 227.3299 0)
+			(at 332.74 171.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11655,7 +11710,7 @@
 			)
 		)
 		(property "Value" "5.1 K"
-			(at 344.17 229.8699 0)
+			(at 332.74 173.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11666,7 +11721,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 343.408 228.6 90)
+			(at 331.978 172.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11677,7 +11732,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 341.63 228.6 0)
+			(at 330.2 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11688,7 +11743,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 341.63 228.6 0)
+			(at 330.2 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11793,7 +11848,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 369.57 189.23 0)
+		(at 358.14 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11804,7 +11859,7 @@
 		(fields_autoplaced yes)
 		(uuid "2392aa66-1b8c-46c2-b8d6-ec107514d290")
 		(property "Reference" "#PWR034"
-			(at 369.57 195.58 0)
+			(at 358.14 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11815,7 +11870,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 369.57 194.31 0)
+			(at 358.14 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11825,7 +11880,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 369.57 189.23 0)
+			(at 358.14 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11836,7 +11891,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 369.57 189.23 0)
+			(at 358.14 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11847,7 +11902,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 369.57 189.23 0)
+			(at 358.14 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11950,7 +12005,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 280.67 109.22 0)
+		(at 330.2 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11961,7 +12016,7 @@
 		(fields_autoplaced yes)
 		(uuid "320ae4bd-0fd8-41d8-b372-fb0f0a313752")
 		(property "Reference" "#PWR024"
-			(at 280.67 115.57 0)
+			(at 330.2 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11972,7 +12027,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 280.67 114.3 0)
+			(at 330.2 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11982,7 +12037,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 280.67 109.22 0)
+			(at 330.2 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11993,7 +12048,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 280.67 109.22 0)
+			(at 330.2 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12004,7 +12059,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 280.67 109.22 0)
+			(at 330.2 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12021,6 +12076,178 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "kicad_projects_library:IRLR7843TRPBF")
+		(at 102.87 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3700bdff-fe94-48df-a4ce-0b5b28dc4d32")
+		(property "Reference" "Q1"
+			(at 114.3 114.2999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IRLR7843TRPBF"
+			(at 114.3 116.8399 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "kicad_projects_library:FDD4685F085"
+			(at 114.3 216.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IRLR7843-DataSheet-v01_01-EN.pdf?fileId=5546d462533600a40153566de53526d8"
+			(at 114.3 316.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "N-Channel 30 V 161A (Tc) 140W (Tc) Surface Mount TO-252AA (DPAK)"
+			(at 102.87 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "2.52"
+			(at 114.3 516.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Infineon"
+			(at 114.3 616.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "IRLR7843TRPBF"
+			(at 114.3 716.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "942-IRLR7843TRPBF"
+			(at 114.3 816.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Infineon-Technologies/IRLR7843TRPBF?qs=Z8%252BeY1k3TIIgO44qG7em9Q%3D%3D"
+			(at 114.3 916.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "IRLR7843TRPBF"
+			(at 114.3 1016.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/irlr7843trpbf/infineon-technologies-ag?region=nac"
+			(at 114.3 1116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1"
+			(uuid "d1a198fd-d3c8-4970-a22e-b058d446698a")
+		)
+		(pin "2"
+			(uuid "585d4b5e-8c93-4f29-80aa-09d28ba052ce")
+		)
+		(pin "3"
+			(uuid "d1313a5b-0ce4-4123-b097-c3d5506cecfa")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -12344,7 +12571,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 314.96 231.14 0)
+		(at 303.53 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12355,7 +12582,7 @@
 		(fields_autoplaced yes)
 		(uuid "40d0a1f4-d0c7-47a2-86f8-4672638b7945")
 		(property "Reference" "#PWR030"
-			(at 314.96 237.49 0)
+			(at 303.53 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12366,7 +12593,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 314.96 236.22 0)
+			(at 303.53 180.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12376,7 +12603,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 314.96 231.14 0)
+			(at 303.53 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12387,7 +12614,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 314.96 231.14 0)
+			(at 303.53 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12398,7 +12625,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 314.96 231.14 0)
+			(at 303.53 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12501,7 +12728,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 289.56 100.33 0)
+		(at 339.09 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12511,7 +12738,7 @@
 		(dnp no)
 		(uuid "437f88f3-4249-4e45-aec8-471380a33c4e")
 		(property "Reference" "J8"
-			(at 290.195 92.71 0)
+			(at 339.725 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12521,7 +12748,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Pin"
-			(at 503.555 72.39 0)
+			(at 553.085 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12532,7 +12759,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_EH_B4B-EH-A_1x04_P2.50mm_Vertical"
-			(at 289.56 100.33 0)
+			(at 339.09 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12543,7 +12770,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 289.56 100.33 0)
+			(at 339.09 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12554,7 +12781,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 289.56 100.33 0)
+			(at 339.09 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12669,7 +12896,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 353.06 208.28 0)
+		(at 341.63 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12680,7 +12907,7 @@
 		(fields_autoplaced yes)
 		(uuid "4c3a9dc0-fc43-4aef-9799-1de1da5dbadb")
 		(property "Reference" "U2"
-			(at 354.7111 200.66 0)
+			(at 343.2811 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12691,7 +12918,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 354.7111 203.2 0)
+			(at 343.2811 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12702,7 +12929,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 354.33 214.63 0)
+			(at 342.9 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12715,7 +12942,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
-			(at 354.33 216.535 0)
+			(at 342.9 160.655 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12727,7 +12954,7 @@
 			)
 		)
 		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
-			(at 353.06 208.28 0)
+			(at 341.63 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12766,7 +12993,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 259.08 109.22 90)
+		(at 308.61 91.44 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12777,7 +13004,7 @@
 		(fields_autoplaced yes)
 		(uuid "4da76187-87c8-4d7d-aeb8-9bd1a23bc5a9")
 		(property "Reference" "R29"
-			(at 259.08 102.87 90)
+			(at 308.61 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12787,7 +13014,7 @@
 			)
 		)
 		(property "Value" "470 Ohm"
-			(at 259.08 105.41 90)
+			(at 308.61 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12797,7 +13024,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 259.08 110.998 90)
+			(at 308.61 93.218 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12808,7 +13035,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 259.08 109.22 0)
+			(at 308.61 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12819,7 +13046,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 259.08 109.22 0)
+			(at 308.61 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12925,7 +13152,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 381 182.88 180)
+		(at 369.57 127 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12935,7 +13162,7 @@
 		(dnp no)
 		(uuid "4fed18f1-3657-4ab3-81de-792bf1f3464b")
 		(property "Reference" "C13"
-			(at 382.016 175.006 0)
+			(at 370.586 119.126 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12946,7 +13173,7 @@
 			)
 		)
 		(property "Value" "10uF/10v"
-			(at 382.016 177.546 0)
+			(at 370.586 121.666 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12957,7 +13184,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 380.0348 179.07 0)
+			(at 368.6048 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12968,7 +13195,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 381 182.88 0)
+			(at 369.57 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12979,7 +13206,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 381 182.88 0)
+			(at 369.57 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13544,7 +13771,7 @@
 	)
 	(symbol
 		(lib_id "desk:5973324507F")
-		(at 279.4 92.71 180)
+		(at 328.93 74.93 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13555,7 +13782,7 @@
 		(fields_autoplaced yes)
 		(uuid "5e414d1a-8be5-4054-ac3f-1cd91397cfde")
 		(property "Reference" "LED3"
-			(at 271.78 85.09 0)
+			(at 321.31 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13565,7 +13792,7 @@
 			)
 		)
 		(property "Value" "5973324507F"
-			(at 271.78 87.63 0)
+			(at 321.31 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13575,7 +13802,7 @@
 			)
 		)
 		(property "Footprint" "kicad_projects_library:5973324507F"
-			(at 266.7 -0.94 0)
+			(at 316.23 -18.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13587,7 +13814,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3-us-west-2.amazonaws.com/catsy.557/C18367A.pdf"
-			(at 266.7 -100.94 0)
+			(at 316.23 -118.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13599,7 +13826,7 @@
 			)
 		)
 		(property "Description" "Green 527nm LED Indication - Discrete 3V 0603 (1608 Metric)"
-			(at 279.4 92.71 0)
+			(at 328.93 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13610,7 +13837,7 @@
 			)
 		)
 		(property "Height" "0.677"
-			(at 266.7 -300.94 0)
+			(at 316.23 -318.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13622,7 +13849,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Dialight"
-			(at 266.7 -400.94 0)
+			(at 316.23 -418.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13634,7 +13861,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "5973324507F"
-			(at 266.7 -500.94 0)
+			(at 316.23 -518.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13646,7 +13873,7 @@
 			)
 		)
 		(property "Mouser Part Number" "645-5973324507F"
-			(at 266.7 -600.94 0)
+			(at 316.23 -618.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13658,7 +13885,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Dialight/5973324507F?qs=gTYE2QTfZfRQvTQx8uApgw%3D%3D"
-			(at 266.7 -700.94 0)
+			(at 316.23 -718.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13670,7 +13897,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 266.7 -800.94 0)
+			(at 316.23 -818.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13682,7 +13909,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 266.7 -900.94 0)
+			(at 316.23 -918.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13703,178 +13930,6 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "LED3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "desk:AOD4184A")
-		(at 135.89 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "60fbdac7-d72b-4973-acf3-59c078399ac5")
-		(property "Reference" "Q2"
-			(at 147.32 114.2999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "AOD4184A"
-			(at 147.32 116.8399 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "desk:AOD4185"
-			(at 147.32 216.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.arrow.com/en/products/aod4184a/alpha-and-omega-semiconductor"
-			(at 147.32 316.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Trans MOSFET N-CH 40V 50A 3-Pin(2+Tab) DPAK"
-			(at 135.89 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "2.4"
-			(at 147.32 516.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Alpha & Omega Semiconductors"
-			(at 147.32 616.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "AOD4184A"
-			(at 147.32 716.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 147.32 816.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 147.32 916.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "AOD4184A"
-			(at 147.32 1016.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/aod4184a/alpha-and-omega-semiconductor?utm_currency=USD&region=nac"
-			(at 147.32 1116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "2"
-			(uuid "ab1aa62b-5d78-41b1-b094-76c4d3f9e151")
-		)
-		(pin "3"
-			(uuid "bfe80d0e-f908-4558-a5d5-f2376af0d24c")
-		)
-		(pin "1"
-			(uuid "a3848827-376d-4696-9cf4-028c423dfdab")
-		)
-		(instances
-			(project "led_dimmer_new_design"
-				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -14109,6 +14164,178 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "kicad_projects_library:IRLR7843TRPBF")
+		(at 135.89 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "659570d9-c92e-4630-bf09-ff69636278af")
+		(property "Reference" "Q2"
+			(at 147.32 114.2999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IRLR7843TRPBF"
+			(at 147.32 116.8399 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "kicad_projects_library:FDD4685F085"
+			(at 147.32 216.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IRLR7843-DataSheet-v01_01-EN.pdf?fileId=5546d462533600a40153566de53526d8"
+			(at 147.32 316.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "N-Channel 30 V 161A (Tc) 140W (Tc) Surface Mount TO-252AA (DPAK)"
+			(at 135.89 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "2.52"
+			(at 147.32 516.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Infineon"
+			(at 147.32 616.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "IRLR7843TRPBF"
+			(at 147.32 716.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "942-IRLR7843TRPBF"
+			(at 147.32 816.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Infineon-Technologies/IRLR7843TRPBF?qs=Z8%252BeY1k3TIIgO44qG7em9Q%3D%3D"
+			(at 147.32 916.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "IRLR7843TRPBF"
+			(at 147.32 1016.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/irlr7843trpbf/infineon-technologies-ag?region=nac"
+			(at 147.32 1116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1"
+			(uuid "82672df6-5e6b-4637-975c-439a52023061")
+		)
+		(pin "2"
+			(uuid "d3cd9f8e-8096-4061-88f9-342706ec284e")
+		)
+		(pin "3"
+			(uuid "38ccabb0-948c-4953-95a1-05b26acfc8e1")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -14606,7 +14833,7 @@
 	)
 	(symbol
 		(lib_id "Diode:SS14")
-		(at 336.55 185.42 270)
+		(at 325.12 129.54 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14617,7 +14844,7 @@
 		(fields_autoplaced yes)
 		(uuid "73436d60-b409-4adb-9da6-613c183d044f")
 		(property "Reference" "D1"
-			(at 339.09 183.8324 90)
+			(at 327.66 127.9524 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14628,7 +14855,7 @@
 			)
 		)
 		(property "Value" "SS14"
-			(at 339.09 186.3724 90)
+			(at 327.66 130.4924 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14638,8 +14865,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA_Handsoldering"
-			(at 332.105 185.42 0)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 320.675 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14650,7 +14877,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/88746/ss12.pdf"
-			(at 336.55 185.42 0)
+			(at 325.12 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14661,7 +14888,7 @@
 			)
 		)
 		(property "Description" "40V 1A Schottky Diode, SMA"
-			(at 336.55 185.42 0)
+			(at 325.12 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14852,7 +15079,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 294.64 105.41 0)
+		(at 344.17 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14863,7 +15090,7 @@
 		(fields_autoplaced yes)
 		(uuid "76ddeb21-6859-412d-a7c5-775ae99ed01b")
 		(property "Reference" "#PWR020"
-			(at 294.64 111.76 0)
+			(at 344.17 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14874,7 +15101,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 294.64 110.49 0)
+			(at 344.17 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14884,7 +15111,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 294.64 105.41 0)
+			(at 344.17 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14895,7 +15122,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 294.64 105.41 0)
+			(at 344.17 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14906,7 +15133,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 294.64 105.41 0)
+			(at 344.17 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15406,7 +15633,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 153.67 179.07 0)
+		(at 168.91 173.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15417,7 +15644,7 @@
 		(fields_autoplaced yes)
 		(uuid "8062d9b2-48f9-439e-a272-daf12a4105fb")
 		(property "Reference" "C7"
-			(at 157.48 177.7999 0)
+			(at 172.72 172.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15428,7 +15655,7 @@
 			)
 		)
 		(property "Value" "10uF/10v"
-			(at 157.48 180.3399 0)
+			(at 172.72 175.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15439,7 +15666,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 154.6352 182.88 0)
+			(at 169.8752 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15450,7 +15677,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 179.07 0)
+			(at 168.91 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15461,7 +15688,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 153.67 179.07 0)
+			(at 168.91 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15488,7 +15715,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 153.67 186.69 0)
+		(at 168.91 181.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15499,7 +15726,7 @@
 		(fields_autoplaced yes)
 		(uuid "8108f51d-2e71-46d2-8878-625ecf1c105e")
 		(property "Reference" "#PWR05"
-			(at 153.67 193.04 0)
+			(at 168.91 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15510,7 +15737,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 156.21 187.9599 0)
+			(at 171.45 182.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15521,7 +15748,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 186.69 0)
+			(at 168.91 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15532,7 +15759,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 186.69 0)
+			(at 168.91 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15543,7 +15770,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 153.67 186.69 0)
+			(at 168.91 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15732,178 +15959,6 @@
 		)
 	)
 	(symbol
-		(lib_id "desk:AOD4184A")
-		(at 102.87 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "84ba535d-7246-43d0-9643-40c7e5843303")
-		(property "Reference" "Q1"
-			(at 114.3 114.2999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "AOD4184A"
-			(at 114.3 116.8399 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "desk:AOD4185"
-			(at 114.3 216.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.arrow.com/en/products/aod4184a/alpha-and-omega-semiconductor"
-			(at 114.3 316.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Trans MOSFET N-CH 40V 50A 3-Pin(2+Tab) DPAK"
-			(at 102.87 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "2.4"
-			(at 114.3 516.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Alpha & Omega Semiconductors"
-			(at 114.3 616.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "AOD4184A"
-			(at 114.3 716.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 114.3 816.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 114.3 916.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "AOD4184A"
-			(at 114.3 1016.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/aod4184a/alpha-and-omega-semiconductor?utm_currency=USD&region=nac"
-			(at 114.3 1116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "2"
-			(uuid "8e85210f-7d3e-463f-857c-c0d9d54f11f1")
-		)
-		(pin "1"
-			(uuid "0ecb363f-9ec4-4c72-9136-2b735133a8bf")
-		)
-		(pin "3"
-			(uuid "6331ac11-d464-4d46-8f66-7556f83daa12")
-		)
-		(instances
-			(project "led_dimmer_new_design"
-				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 25.4 209.55 270)
 		(unit 1)
@@ -16065,7 +16120,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 336.55 228.6 180)
+		(at 325.12 172.72 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16075,7 +16130,7 @@
 		(dnp no)
 		(uuid "874d4d07-5867-4401-a654-32237684fa9f")
 		(property "Reference" "R32"
-			(at 330.962 227.584 0)
+			(at 319.532 171.704 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16086,7 +16141,7 @@
 			)
 		)
 		(property "Value" "5.1 K"
-			(at 330.962 230.124 0)
+			(at 319.532 174.244 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16097,7 +16152,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 338.328 228.6 90)
+			(at 326.898 172.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16108,7 +16163,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 336.55 228.6 0)
+			(at 325.12 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16119,7 +16174,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 336.55 228.6 0)
+			(at 325.12 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16229,7 +16284,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 279.4 92.71 0)
+		(at 328.93 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16240,7 +16295,7 @@
 		(fields_autoplaced yes)
 		(uuid "8be5acd0-bf96-4b6a-bc01-39e29a229eef")
 		(property "Reference" "#PWR023"
-			(at 279.4 99.06 0)
+			(at 328.93 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16251,7 +16306,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 279.4 97.79 0)
+			(at 328.93 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16261,7 +16316,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 279.4 92.71 0)
+			(at 328.93 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16272,7 +16327,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 279.4 92.71 0)
+			(at 328.93 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16283,7 +16338,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 279.4 92.71 0)
+			(at 328.93 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16628,7 +16683,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 339.09 234.95 0)
+		(at 327.66 179.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16639,7 +16694,7 @@
 		(fields_autoplaced yes)
 		(uuid "9eae57c6-0fe8-4d3e-b415-56cea1bd58d8")
 		(property "Reference" "#PWR028"
-			(at 339.09 241.3 0)
+			(at 327.66 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16650,7 +16705,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 339.09 240.03 0)
+			(at 327.66 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16660,7 +16715,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 339.09 234.95 0)
+			(at 327.66 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16671,7 +16726,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 339.09 234.95 0)
+			(at 327.66 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16682,7 +16737,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 339.09 234.95 0)
+			(at 327.66 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16699,6 +16754,247 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "kicad_projects_library:ESP32-C3-WROOM-02-N4")
+		(at 101.6 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a17c3551-c622-4109-bfef-4d2f249b840c")
+		(property "Reference" "IC2"
+			(at 118.11 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ESP32-C3-WROOM-02-N4"
+			(at 118.11 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kicad_projects_library:ESP32C3WROOM02N4"
+			(at 130.81 265.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.ch/datasheet/2/891/Espressif_ESP32_C3_WROOM_02-2006871.pdf"
+			(at 130.81 365.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "WiFi Modules (802.11) (Engineering Samples) SMD module, ESP32-C3, 4MB SPI flash, PCB antenna, -40 C +85 C"
+			(at 101.6 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "3.35"
+			(at 130.81 565.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Espressif Systems"
+			(at 130.81 665.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ESP32-C3-WROOM-02-N4"
+			(at 130.81 765.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "356-ESP32C3WROOM02N4"
+			(at 130.81 865.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Espressif-Systems/ESP32-C3-WROOM-02-N4?qs=stqOd1AaK7%2FqjTZKEOgfUg%3D%3D"
+			(at 130.81 965.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 130.81 1065.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 130.81 1165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3"
+			(uuid "834506d8-c2c2-4972-9b50-7936434e5e3a")
+		)
+		(pin "9"
+			(uuid "75ba88f3-9a87-4573-8f11-f409e830ea2c")
+		)
+		(pin "11"
+			(uuid "c773629d-179d-43e9-9769-4abe4ad254cc")
+		)
+		(pin "13"
+			(uuid "62bc6fe0-3abd-47a6-8c22-ab5e894a5a6b")
+		)
+		(pin "15"
+			(uuid "005f568f-bb8a-4b57-b5a7-2876ab952b26")
+		)
+		(pin "19"
+			(uuid "bd965556-2c98-490f-a07f-53bfb5df8e8f")
+		)
+		(pin "2"
+			(uuid "cf8e9928-09ae-43bd-b73d-37cb7d993f4d")
+		)
+		(pin "4"
+			(uuid "92b5ef39-cab3-4a4e-b402-a8a37c09b9e0")
+		)
+		(pin "18"
+			(uuid "f353ddf3-3e77-4e54-8824-2f49769c6006")
+		)
+		(pin "5"
+			(uuid "d95ad54a-fcc1-4d16-963e-a938d08d40e1")
+		)
+		(pin "6"
+			(uuid "672bfdfe-3bbb-4d7c-afd6-728162cd31d3")
+		)
+		(pin "1"
+			(uuid "3c919454-ccba-4632-8239-1b0a0624dcf3")
+		)
+		(pin "8"
+			(uuid "2741cc97-5dbb-4704-bd9b-444f8ea5e5d1")
+		)
+		(pin "7"
+			(uuid "d5ccdaff-dcbe-48bb-b95e-dcb7b825ef8e")
+		)
+		(pin "10"
+			(uuid "86f802bd-e423-4107-86e1-b1b2a2b6f63f")
+		)
+		(pin "12"
+			(uuid "566b094e-8f17-47a0-8f81-66c52f713324")
+		)
+		(pin "14"
+			(uuid "d3729de7-7427-4f6f-8d15-96904bc69e1e")
+		)
+		(pin "16"
+			(uuid "1c5e46cf-6894-45e3-97af-d0256048f6bf")
+		)
+		(pin "17"
+			(uuid "0224f6a1-acff-4feb-8891-f4fc0ab12727")
+		)
+		(pin "21"
+			(uuid "e1a91219-cfe4-4a7f-be12-59d0717879bc")
+		)
+		(pin "26"
+			(uuid "05983def-d43f-47a6-baf8-8f3782acb9ee")
+		)
+		(pin "27"
+			(uuid "6e8b5465-e9bc-4b2a-807c-3219fefe402a")
+		)
+		(pin "23"
+			(uuid "512bb8ed-7c7c-49fe-8d95-1cfc59f7499e")
+		)
+		(pin "22"
+			(uuid "0948de94-a0b5-4129-813f-18354ae9fdab")
+		)
+		(pin "25"
+			(uuid "2b8c3f5e-5006-43f3-b3d6-19abb9e7ef23")
+		)
+		(pin "20"
+			(uuid "63599f8a-f87c-487f-b23f-88d4580ea2dd")
+		)
+		(pin "24"
+			(uuid "ca2943bd-0611-4b11-916f-61fa64a592b1")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "IC2")
 					(unit 1)
 				)
 			)
@@ -17264,7 +17560,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 257.81 92.71 90)
+		(at 307.34 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17275,7 +17571,7 @@
 		(fields_autoplaced yes)
 		(uuid "b19d8145-da8a-4c0d-8307-2f2f02c03316")
 		(property "Reference" "R28"
-			(at 257.81 86.36 90)
+			(at 307.34 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17285,7 +17581,7 @@
 			)
 		)
 		(property "Value" "470 Ohm"
-			(at 257.81 88.9 90)
+			(at 307.34 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17295,7 +17591,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 257.81 94.488 90)
+			(at 307.34 76.708 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17306,7 +17602,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 257.81 92.71 0)
+			(at 307.34 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17317,7 +17613,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 257.81 92.71 0)
+			(at 307.34 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17583,7 +17879,7 @@
 	)
 	(symbol
 		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
-		(at 314.96 208.28 0)
+		(at 303.53 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17594,7 +17890,7 @@
 		(fields_autoplaced yes)
 		(uuid "bfc055e3-fa94-4a7a-8527-646700cfbf64")
 		(property "Reference" "J5"
-			(at 314.96 185.42 0)
+			(at 303.53 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17604,7 +17900,7 @@
 			)
 		)
 		(property "Value" "USB_C_Receptacle_USB2.0_16P"
-			(at 314.96 187.96 0)
+			(at 303.53 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17614,7 +17910,7 @@
 			)
 		)
 		(property "Footprint" "Connector_USB:USB_C_Receptacle_XKB_U262-16XN-4BVC11"
-			(at 318.77 208.28 0)
+			(at 307.34 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17625,7 +17921,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 318.77 208.28 0)
+			(at 307.34 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17636,7 +17932,7 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
-			(at 314.96 208.28 0)
+			(at 303.53 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18107,7 +18403,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 88.9 177.8 270)
+		(at 90.17 172.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18117,7 +18413,7 @@
 		(dnp no)
 		(uuid "c8fb0904-fbcc-4c36-9134-ec4b1c41e828")
 		(property "Reference" "R27"
-			(at 88.9 181.864 90)
+			(at 94.234 172.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18127,7 +18423,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 88.9 180.086 90)
+			(at 92.456 172.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18137,7 +18433,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 88.9 176.022 90)
+			(at 88.392 172.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18148,7 +18444,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 177.8 0)
+			(at 90.17 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18159,7 +18455,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 88.9 177.8 0)
+			(at 90.17 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18185,8 +18481,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 116.84 208.28 0)
+		(lib_id "Device:R")
+		(at 140.97 172.72 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18194,11 +18490,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cdfcf13b-5c04-4092-8d04-4c7673d9f33a")
-		(property "Reference" "#PWR014"
-			(at 116.84 214.63 0)
-			(hide yes)
+		(uuid "ccba89ab-7e5f-406f-9ee9-cb150b102428")
+		(property "Reference" "R26"
+			(at 140.97 168.656 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18207,8 +18501,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 116.84 213.36 0)
+		(property "Value" "10K"
+			(at 140.97 170.434 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18217,8 +18511,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 116.84 208.28 0)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 140.97 174.498 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18229,7 +18523,88 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 208.28 0)
+			(at 140.97 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 140.97 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3d90d276-08c9-4a37-9591-be91bea138ce")
+		)
+		(pin "1"
+			(uuid "7db2bde3-4868-4e25-97f9-b9f8a6e30a87")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 134.62 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cdfcf13b-5c04-4092-8d04-4c7673d9f33a")
+		(property "Reference" "#PWR014"
+			(at 134.62 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 134.62 210.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 134.62 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18240,7 +18615,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 116.84 208.28 0)
+			(at 134.62 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18514,7 +18889,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 355.6 182.88 180)
+		(at 344.17 127 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18524,7 +18899,7 @@
 		(dnp no)
 		(uuid "d8534aba-8152-44e8-a649-4549c74ca714")
 		(property "Reference" "C12"
-			(at 350.012 174.752 0)
+			(at 338.582 118.872 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18535,7 +18910,7 @@
 			)
 		)
 		(property "Value" "10uF/10v"
-			(at 350.012 177.292 0)
+			(at 338.582 121.412 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18546,7 +18921,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 354.6348 179.07 0)
+			(at 343.2048 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18557,7 +18932,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355.6 182.88 0)
+			(at 344.17 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18568,7 +18943,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 355.6 182.88 0)
+			(at 344.17 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18595,7 +18970,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 142.24 179.07 0)
+		(at 157.48 173.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18606,7 +18981,7 @@
 		(fields_autoplaced yes)
 		(uuid "d8591713-1e83-46c9-8b57-e878ff25ea3b")
 		(property "Reference" "C6"
-			(at 146.05 177.7999 0)
+			(at 161.29 172.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18617,7 +18992,7 @@
 			)
 		)
 		(property "Value" "100nF/10v"
-			(at 146.05 180.3399 0)
+			(at 161.29 175.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18628,7 +19003,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 143.2052 182.88 0)
+			(at 158.4452 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18639,7 +19014,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 179.07 0)
+			(at 157.48 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18650,7 +19025,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 142.24 179.07 0)
+			(at 157.48 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18920,7 +19295,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:AP2112K-3.3")
-		(at 369.57 181.61 0)
+		(at 358.14 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18931,7 +19306,7 @@
 		(fields_autoplaced yes)
 		(uuid "e0925a77-673f-48b5-b034-7fb273be2aff")
 		(property "Reference" "U5"
-			(at 369.57 172.72 0)
+			(at 358.14 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18941,7 +19316,7 @@
 			)
 		)
 		(property "Value" "AP2112K-3.3"
-			(at 369.57 175.26 0)
+			(at 358.14 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18951,7 +19326,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5_HandSoldering"
-			(at 369.57 173.355 0)
+			(at 358.14 117.475 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18962,7 +19337,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
-			(at 369.57 179.07 0)
+			(at 358.14 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18973,7 +19348,7 @@
 			)
 		)
 		(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
-			(at 369.57 181.61 0)
+			(at 358.14 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19002,167 +19377,6 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "U5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 87.63 193.04 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e236e81c-b455-40a1-bec1-447bf25d4028")
-		(property "Reference" "R26"
-			(at 87.63 188.976 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 87.63 190.754 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 87.63 194.818 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 87.63 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "139f146e-7495-4dcc-aeb0-3723c1634eda")
-		)
-		(pin "1"
-			(uuid "a4f3f881-6022-41c9-84b6-213ea5856d6e")
-		)
-		(instances
-			(project "led_dimmer_new_design"
-				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "R26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 158.75 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e2fce171-4667-49f2-b41a-5d1ab479247c")
-		(property "Reference" "C9"
-			(at 162.56 158.7499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF/10v"
-			(at 162.56 161.2899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 159.7152 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 158.75 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 158.75 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "440fb08a-a064-4372-8bc7-531ef9694e3c")
-		)
-		(pin "1"
-			(uuid "0c50bde7-afdf-44a4-a9b5-6aba4a45e936")
-		)
-		(instances
-			(project "led_dimmer_new_design"
-				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -19410,7 +19624,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 381 186.69 0)
+		(at 369.57 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19421,7 +19635,7 @@
 		(fields_autoplaced yes)
 		(uuid "ed94ef2d-902b-46fa-8b7c-be283cbb028b")
 		(property "Reference" "#PWR033"
-			(at 381 193.04 0)
+			(at 369.57 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19432,7 +19646,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 381 191.77 0)
+			(at 369.57 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19442,7 +19656,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 381 186.69 0)
+			(at 369.57 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19453,7 +19667,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 381 186.69 0)
+			(at 369.57 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19464,7 +19678,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 381 186.69 0)
+			(at 369.57 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19648,180 +19862,8 @@
 		)
 	)
 	(symbol
-		(lib_id "desk:AOD4184A")
-		(at 199.39 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "efc00538-3588-4a10-8c41-bc8ab548799d")
-		(property "Reference" "Q4"
-			(at 210.82 114.2999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "AOD4184A"
-			(at 210.82 116.8399 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "desk:AOD4185"
-			(at 210.82 216.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.arrow.com/en/products/aod4184a/alpha-and-omega-semiconductor"
-			(at 210.82 316.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Trans MOSFET N-CH 40V 50A 3-Pin(2+Tab) DPAK"
-			(at 199.39 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "2.4"
-			(at 210.82 516.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Alpha & Omega Semiconductors"
-			(at 210.82 616.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "AOD4184A"
-			(at 210.82 716.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 210.82 816.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 210.82 916.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "AOD4184A"
-			(at 210.82 1016.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/aod4184a/alpha-and-omega-semiconductor?utm_currency=USD&region=nac"
-			(at 210.82 1116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "3"
-			(uuid "6df89c01-7bc1-413f-ad80-0a1eab46005d")
-		)
-		(pin "1"
-			(uuid "af3be3c4-aaf0-4363-9ccf-c8644b99f2cc")
-		)
-		(pin "2"
-			(uuid "ffc8b2fe-0f49-4f5f-9dd6-93f637330a7b")
-		)
-		(instances
-			(project "led_dimmer_new_design"
-				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "Q4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 307.34 231.14 0)
+		(at 295.91 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19832,7 +19874,7 @@
 		(fields_autoplaced yes)
 		(uuid "f0f79982-f9e5-41d0-9d15-50531897199f")
 		(property "Reference" "#PWR031"
-			(at 307.34 237.49 0)
+			(at 295.91 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19843,7 +19885,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 307.34 236.22 0)
+			(at 295.91 180.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19853,7 +19895,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 307.34 231.14 0)
+			(at 295.91 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19864,7 +19906,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 307.34 231.14 0)
+			(at 295.91 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19875,7 +19917,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 307.34 231.14 0)
+			(at 295.91 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19899,7 +19941,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 353.06 215.9 0)
+		(at 341.63 160.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19910,7 +19952,7 @@
 		(fields_autoplaced yes)
 		(uuid "f1631c50-2e78-4acc-bf07-1deba3abb57e")
 		(property "Reference" "#PWR029"
-			(at 353.06 222.25 0)
+			(at 341.63 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19921,7 +19963,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 353.06 220.98 0)
+			(at 341.63 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19931,7 +19973,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 353.06 215.9 0)
+			(at 341.63 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19942,7 +19984,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 353.06 215.9 0)
+			(at 341.63 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19953,7 +19995,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 353.06 215.9 0)
+			(at 341.63 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20054,8 +20096,8 @@
 		)
 	)
 	(symbol
-		(lib_id "RF_Module:ESP32-C3-WROOM-02")
-		(at 116.84 185.42 0)
+		(lib_id "kicad_projects_library:IRLR7843TRPBF")
+		(at 199.39 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20064,9 +20106,20 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "fa3fa892-cb27-463f-a9b6-a3e37328916c")
-		(property "Reference" "U1"
-			(at 118.9833 160.02 0)
+		(uuid "f33eef8b-2cb7-4abd-9540-097f38ded858")
+		(property "Reference" "Q4"
+			(at 210.82 114.2999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IRLR7843TRPBF"
+			(at 210.82 116.8399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20077,19 +20130,32 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESP32-C3-WROOM-02"
-			(at 118.9833 162.56 0)
+		(property "Footprint" "kicad_projects_library:FDD4685F085"
+			(at 210.82 216.84 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify left top)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-C3-WROOM-02"
-			(at 116.84 184.785 0)
+		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IRLR7843-DataSheet-v01_01-EN.pdf?fileId=5546d462533600a40153566de53526d8"
+			(at 210.82 316.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "N-Channel 30 V 161A (Tc) 140W (Tc) Surface Mount TO-252AA (DPAK)"
+			(at 199.39 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20099,8 +20165,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-c3-wroom-02_datasheet_en.pdf"
-			(at 116.84 184.785 0)
+		(property "Height" "2.52"
+			(at 210.82 516.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20108,10 +20174,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
-		(property "Description" "802.11 b/g/n Wi­Fi and Bluetooth 5 module, ESP32­C3 SoC, RISC­V microprocessor, On-board antenna"
-			(at 116.84 184.785 0)
+		(property "Manufacturer_Name" "Infineon"
+			(at 210.82 616.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20119,69 +20186,254 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
-		(pin "17"
-			(uuid "f0ea11b8-6c46-4453-ae1a-d04ba40b8663")
+		(property "Manufacturer_Part_Number" "IRLR7843TRPBF"
+			(at 210.82 716.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
 		)
-		(pin "5"
-			(uuid "9e603b83-1a86-475a-a434-19e369824de1")
+		(property "Mouser Part Number" "942-IRLR7843TRPBF"
+			(at 210.82 816.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
 		)
-		(pin "8"
-			(uuid "3b301581-6471-47a8-9dad-d450b770b168")
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Infineon-Technologies/IRLR7843TRPBF?qs=Z8%252BeY1k3TIIgO44qG7em9Q%3D%3D"
+			(at 210.82 916.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
 		)
-		(pin "11"
-			(uuid "c125df1d-f608-4082-9904-7dbc447a2433")
+		(property "Arrow Part Number" "IRLR7843TRPBF"
+			(at 210.82 1016.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
 		)
-		(pin "4"
-			(uuid "ef9b2e44-6a71-41a7-901c-02f10ba0f936")
-		)
-		(pin "14"
-			(uuid "ccca5548-334e-454e-871f-be5a0b876c91")
-		)
-		(pin "9"
-			(uuid "c65c8dbd-ffe2-4bd8-aee8-4def052b1c12")
-		)
-		(pin "2"
-			(uuid "4c8dac95-98d8-45f9-a599-d94f4716fb81")
-		)
-		(pin "7"
-			(uuid "92b33f4c-7142-4ac3-a544-0b6f8ecb82ee")
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/irlr7843trpbf/infineon-technologies-ag?region=nac"
+			(at 210.82 1116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
 		)
 		(pin "1"
-			(uuid "3e0b7a02-66b5-40d6-8ba1-aef47ff4717b")
+			(uuid "f5cad9f2-8012-46b1-aa65-78d763020d00")
 		)
-		(pin "10"
-			(uuid "b6bbb563-03b6-44cd-b315-21b77ad1a340")
-		)
-		(pin "13"
-			(uuid "e044f304-84fc-458c-857e-9892c84a356e")
-		)
-		(pin "16"
-			(uuid "65089ec6-3021-4882-b367-7f2e0de6db15")
-		)
-		(pin "15"
-			(uuid "00747140-0036-4a42-bd92-d49ab7694a80")
-		)
-		(pin "19"
-			(uuid "3da338d4-583f-4f3d-b905-66a256dc39e3")
+		(pin "2"
+			(uuid "fe29073c-72c4-4d7e-91b6-41abdd3b6f90")
 		)
 		(pin "3"
-			(uuid "440f1286-3200-42d0-be34-63fb91485fd0")
-		)
-		(pin "6"
-			(uuid "3e172ae1-d2f0-40bc-81ba-8824c21b5bdc")
-		)
-		(pin "12"
-			(uuid "924e932c-77a4-458a-86c3-f657f9f7df1b")
-		)
-		(pin "18"
-			(uuid "182b263a-49c4-4041-b9f2-d17ac706f66f")
+			(uuid "834e0769-7db3-4a51-b811-3762e33962cc")
 		)
 		(instances
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "U1")
+					(reference "Q4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "kicad_projects_library:IRLR7843TRPBF")
+		(at 166.37 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f86fe66b-31b8-407a-9b74-489e952f67ae")
+		(property "Reference" "Q3"
+			(at 177.8 114.2999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IRLR7843TRPBF"
+			(at 177.8 116.8399 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "kicad_projects_library:FDD4685F085"
+			(at 177.8 216.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IRLR7843-DataSheet-v01_01-EN.pdf?fileId=5546d462533600a40153566de53526d8"
+			(at 177.8 316.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "N-Channel 30 V 161A (Tc) 140W (Tc) Surface Mount TO-252AA (DPAK)"
+			(at 166.37 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "2.52"
+			(at 177.8 516.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Infineon"
+			(at 177.8 616.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "IRLR7843TRPBF"
+			(at 177.8 716.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "942-IRLR7843TRPBF"
+			(at 177.8 816.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Infineon-Technologies/IRLR7843TRPBF?qs=Z8%252BeY1k3TIIgO44qG7em9Q%3D%3D"
+			(at 177.8 916.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "IRLR7843TRPBF"
+			(at 177.8 1016.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/irlr7843trpbf/infineon-technologies-ag?region=nac"
+			(at 177.8 1116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1"
+			(uuid "bc13bddc-8bec-45cf-8a4f-8184ea8afb0e")
+		)
+		(pin "2"
+			(uuid "fc76748f-c1ee-4057-a0e5-cf920f08dee3")
+		)
+		(pin "3"
+			(uuid "dcf88813-d2f9-463d-8aa0-545d0c0fd0fa")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "Q3")
 					(unit 1)
 				)
 			)

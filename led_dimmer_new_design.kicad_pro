@@ -50,7 +50,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 1.0
+          "min_clearance": 0.5
         }
       },
       "diff_pair_dimensions": [
@@ -63,10 +63,6 @@
       "drc_exclusions": [
         [
           "lib_footprint_mismatch|137620000|24267500|06b6bbde-53f9-4c79-8d18-a7a0e46b8fb1|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_mismatch|216050000|59040000|c951af29-abf3-4dd2-9b2f-66f68c5f349a|00000000-0000-0000-0000-000000000000",
           ""
         ]
       ],
@@ -104,7 +100,7 @@
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
-        "missing_courtyard": "error",
+        "missing_courtyard": "ignore",
         "missing_footprint": "warning",
         "missing_tuning_profile": "warning",
         "net_conflict": "warning",
@@ -678,7 +674,7 @@
         "uuid": "6f91a2da-107b-4a2c-b948-7083cc407ac3"
       }
     ],
-    "used_designators": "",
+    "used_designators": "R26,IC2,U1,Q1-4",
     "variants": []
   },
   "sheets": [
