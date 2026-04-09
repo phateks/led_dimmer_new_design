@@ -657,7 +657,7 @@
 			(at 3.41 0 90)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "913147c3-82ea-4f31-a576-97bf9b816dd9")
+			(uuid "59204c31-068b-4fee-9d8d-e252d288e83a")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -671,7 +671,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "54a54a74-007f-4af2-8fc9-cf690bc0d9bd")
+			(uuid "a9394e39-bba4-43c9-a840-44ba0f3556cb")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -685,7 +685,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "18441081-58b7-4dbc-9d26-134e471ad08f")
+			(uuid "f08971cd-1224-41e6-9275-3da9439ec269")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -699,7 +699,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a654cb93-8443-4ddf-a014-39a1bdea82c7")
+			(uuid "86f02b08-45c7-4ccd-84d8-c11b4c5e2778")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -2229,7 +2229,7 @@
 			(at -2.250001 2.605 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "16a34524-cebc-4ea9-89d1-6aa405945940")
+			(uuid "0e528404-c923-472b-8729-88b0fd216f7c")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -2243,7 +2243,7 @@
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "d2753410-383e-4947-8aea-d20e1cf0cee7")
+			(uuid "a4b74f8a-ac95-49a7-b162-c9bb9b53f9a0")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -2257,7 +2257,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4872b41a-ac81-41a2-bbc1-bdb5d9029206")
+			(uuid "62ce55cc-e70c-48e3-a8bd-d5d2803002d9")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -2271,7 +2271,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "429af601-7be0-4e3a-9b41-22a1232ff0e1")
+			(uuid "b5ff1084-5ba9-4800-8d1d-f6ba78178f0e")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -3565,7 +3565,7 @@
 			(at 0 -1.85 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "4da6a0fd-b714-47b1-9b78-6cfe6032407f")
+			(uuid "d1878e82-f5f6-4287-80d0-f320ee9667dc")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -3578,7 +3578,7 @@
 			(at 0 1.85 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "02714663-4572-4740-a05f-86e945ded1d2")
+			(uuid "6b7a0900-c9bb-44f5-8b43-7dead4215c75")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -3592,7 +3592,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d73b8e5e-0d00-44b7-9d22-887bfbc12f4b")
+			(uuid "7bba9422-e2e9-4e0e-8f0f-eae91eee2e17")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -3606,7 +3606,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3b79c16c-4421-4c02-bed2-da633ae6244a")
+			(uuid "ada1ccd3-3c1e-4106-8f09-7b3d2cea5265")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -5592,7 +5592,7 @@
 			(at 1.6 -4.65 90)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "3be1ea2d-bed2-4710-8aa3-02105509bfb8")
+			(uuid "17a140d4-0ed9-4589-ac1c-a6c5182176df")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -5606,7 +5606,7 @@
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "2a2acf81-d7b1-48d5-8686-71bd1033af52")
+			(uuid "d57794b5-e7f6-4ea6-91e8-69dece514e8b")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -5620,7 +5620,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6e411678-81b4-473f-91d7-dd62752f562c")
+			(uuid "bb7c354c-cfd0-41bd-8367-21b7cee9f941")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -5634,7 +5634,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ba21edbb-70de-46a4-b5e5-0aa92c67f6c0")
+			(uuid "ccf95b2a-8ede-4e64-8203-842cafbce119")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -8079,7 +8079,7 @@
 			(at -3.38 -0.06 90)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "bf14ed77-0b50-4c74-b7da-470206bb388d")
+			(uuid "56c43cbc-9f91-4c78-b476-28109bb1d93d")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -8093,7 +8093,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6d7e4cc0-5e23-4cec-abe4-4b757d762346")
+			(uuid "ddcde25d-3bc0-423c-9cfb-3c11907055eb")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -8107,7 +8107,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "15589c2c-eacf-4620-a67a-2d4aa4789b60")
+			(uuid "a552e28a-2876-4031-9924-5fd7ca149d83")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -8121,7 +8121,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2769e4e6-6917-45b6-9dae-be09036593fb")
+			(uuid "f62f3d0e-6676-4cb9-a919-03dc0f4cb642")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -8855,7 +8855,7 @@
 			(at 0 -1.85 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "57b9e56a-32ee-42ad-82bb-79d9fd89baaf")
+			(uuid "50ee1661-007c-4dac-8673-8bd82ebe807a")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -8869,7 +8869,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "40828f21-3827-47b8-84a4-f5387d1cd21e")
+			(uuid "203e37e2-787b-4f89-acd0-5f2e5b4e6a60")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -8883,7 +8883,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c7a5c821-2508-441f-8850-8c62a54d1d94")
+			(uuid "e0e2fce4-a52e-4149-859e-b898f41df55e")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -8897,7 +8897,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "30d0441b-457f-492d-acce-770b84515554")
+			(uuid "29e145e1-12b1-48d5-8758-7401fc5875a1")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -9173,7 +9173,7 @@
 			(at -2.69 0.04 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "a6b01db4-34cd-451f-b8fd-7435dd25247b")
+			(uuid "189702b3-4409-4309-ba9b-08ed7039b250")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -9187,7 +9187,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e37f0444-8b32-49a2-a573-ccfe6bf27190")
+			(uuid "93911570-c7b2-4853-8d00-832552d29576")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -9201,7 +9201,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c1cbc1db-732d-4e5e-8f18-5a70f81eabf5")
+			(uuid "dc0855f5-1653-48c9-bb82-ad6ee4ee011f")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -9215,7 +9215,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "80776b51-707f-4103-af68-5e6ee4ed8517")
+			(uuid "69a2e787-0ee1-4d57-95a2-7be1a4fac9ef")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -9332,7 +9332,7 @@
 			(at -2.62 -0.03 90)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "58b25b9d-5637-41c9-864c-5c66f998b197")
+			(uuid "348e8bb0-11cb-4924-a5c0-14c94a58549a")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -9346,7 +9346,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7ecf6f53-87ad-4aa1-ad08-1cc8680b0ce1")
+			(uuid "81ea9f5d-94e6-47c2-9880-258af1ebf785")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -9360,7 +9360,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "511db363-f784-4179-a685-e08a5f16d7e6")
+			(uuid "3918353c-94d1-48b3-a493-df6170f55056")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -9374,7 +9374,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ab1dd436-9090-47a6-b4e6-2719402103d0")
+			(uuid "4f7dbf3a-4623-4652-a8a1-bad270c85ac7")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -15831,7 +15831,7 @@
 			(at 3.4575 0.18 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "b296354f-866e-46b0-a5b8-f47672357527")
+			(uuid "de9e96e2-27c2-476f-b32e-84f575301057")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -15845,7 +15845,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8b314797-4616-4485-b48c-1f1de2a9def2")
+			(uuid "9081a58c-fc52-4da8-b406-d628bdd5d532")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -15859,7 +15859,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4249bddc-48d4-4b91-b90d-f1186ee317af")
+			(uuid "5149c9a5-71e3-41ec-bec8-40262670e808")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -15873,7 +15873,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "44433ab6-0cf6-4915-bc7f-8ef97b343876")
+			(uuid "d88fba5d-6dd5-4758-8402-e3d2fbcd9a70")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -17282,7 +17282,7 @@
 			(at 0.06 -1.36 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "02ef1111-19f5-4cf0-ab48-e2b53a2ee50b")
+			(uuid "2eb32d32-6771-4eb0-b38d-8e859fa9b1a6")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -17296,7 +17296,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e0251b9e-792b-499f-a1f2-e38c983913c0")
+			(uuid "c1de1d96-938c-4673-a9fd-a93b9af4660d")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -17310,7 +17310,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6805a122-0c46-4bcb-a607-6822d9fecbd1")
+			(uuid "236d2ced-afb4-49f5-b540-cd6e8c929153")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -17324,7 +17324,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e65f4b74-ce26-4c80-846d-55f382324303")
+			(uuid "7b61c40b-1c2c-4de4-b816-1e47271df0e9")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -27452,6 +27452,52 @@
 				(xy 172.22081 21.268824) (xy 172.243123 21.259535) (xy 172.406429 21.209598) (xy 172.430116 21.204819)
 				(xy 172.606059 21.186917) (xy 172.618131 21.186282) (xy 174.496375 21.179287) (xy 175.983508 21.173748)
 			)
+		)
+	)
+	(group ""
+		(uuid "5e1189c7-c3dc-4e97-a3c4-53581278830e")
+		(members "0696943f-086c-4158-8a50-5ec14365397e" "06fe3648-13a6-409c-9d84-1fa77de8bbdc"
+			"09211d0e-0592-4fa1-bb35-f444ec060ac8" "0c1ae8fb-9a32-4b9c-87b1-078c47700fc9"
+			"0f239079-7f1c-45f6-988e-ab25186f001d" "0f4abb69-298b-4907-95ab-ddc6af2161ea"
+			"0f7d6011-c62e-426a-875b-3a50c507e90b" "0fcf9633-a608-4de8-9d0e-0e23d1d9b28d"
+			"157d328b-d134-4d66-8bb4-260faf164ad2" "15c31f25-2d30-4968-b7de-915e69b35992"
+			"1b370c1a-1cb9-46a1-933f-8ae47e666d4a" "1b47937f-cd67-4034-9fbb-0322c271cf6f"
+			"1e22ac17-5e5e-40b4-8a66-32d34763eb21" "1ff70fd3-9cdd-4b98-bd11-c60ea4a5c357"
+			"2056eb7f-c7da-4326-9774-43a352144b2b" "22d5a235-0999-40da-99a2-f5651cdfd9f5"
+			"2668995e-fcd7-474c-bde4-50e6a5851a58" "2725f778-b5de-4244-aa6e-56a2ae45d6b3"
+			"28ba524b-9910-402d-950c-f4cad7717bf8" "316d1e0e-f4f5-4ba5-9ee0-6c68ffba530b"
+			"33887f2b-70e4-4165-b211-a0f92ff26476" "34a32863-367a-4467-8601-e376c57fc39c"
+			"3947eeb3-1d4f-4e6a-aafe-e4be4364d24b" "3c32ad99-8c1f-4e16-ba27-152e9096d535"
+			"3f656530-8fcb-4582-8c27-6c1f5729e72a" "424c442f-b1bd-46a0-951a-8ea820e777e5"
+			"4d69d763-895f-4cf1-8524-4fb01838eeb9" "51279a14-3bde-4b00-a894-2e1fd910ae4a"
+			"5157ee1c-07f2-42d3-816b-f5eba588bda4" "52618d01-4d6d-402b-b24d-db5c8dcedc29"
+			"58b2050d-00dc-4fbf-80c2-fc72f98584e2" "5ba11f5c-510d-4158-b1d7-05abee053c58"
+			"5bd5adec-1e47-45dd-b029-1b5bfae8d97c" "6076ae1c-dc77-474c-8c2b-bdf2f9d3f36d"
+			"6474b0c4-3ea7-44b8-9c24-b9adb74993e0" "66ad6c7d-0afa-4eea-98ad-8fee8288b80c"
+			"69597f0c-278b-4c22-8bb4-b544094667f9" "6beefd8a-5eac-4880-88f7-6b567bbe9880"
+			"6bfaae99-52a3-442a-a14e-9ac125fbc241" "6c7d89bd-5ad5-4e88-8617-cf81609896c2"
+			"6cda7c79-906c-49ce-82db-955ddf713a0c" "6e6a51a0-a87f-450a-8c3b-db33eacc5d55"
+			"6f565c3a-ed02-41c2-a978-ef2d3ad42795" "719dc0c3-9278-4bc4-b65e-c7e64fb71566"
+			"74566a25-c0a1-4fbf-9337-ac94b8acda2f" "7494b793-8959-473d-afb6-4d344f38ba41"
+			"76e6a41f-d3ac-46e9-b7a7-33cb986e00b1" "77538672-77d1-4e6a-a39b-ddae2228df5f"
+			"7b7a3b2f-00b3-4497-927c-382f4e104af6" "7bfa3522-39c7-4bd1-a5b4-48ec773cfd3c"
+			"84093f0d-11c4-4f85-a92c-0db9b9ea7b64" "871a0427-d870-49a1-ad52-bcadd4be8570"
+			"88a088f6-dcb9-437c-aa1e-9c01de75d07b" "8ce52210-159d-494c-9bed-c0992cd167df"
+			"937155b3-0d5f-4ad2-9d0f-147c9b4eaeb4" "961bcffc-a038-4a65-854e-05e0f9048cb8"
+			"97d155b7-520d-4b68-af3b-5ee57481e5ca" "9861302b-3134-45ab-8a58-8bef3936fb11"
+			"9e1c6111-fddb-41cd-88f5-12fe392e49ff" "9e32250a-1e7b-485f-ad3f-622b31cee7c5"
+			"a0af96d2-a15b-473e-bd6f-d6260375e779" "a30c0cc2-5a02-473e-b3a8-aafcbf29f4d9"
+			"a440b332-523b-4035-ae5e-ae0d66998608" "af3478da-a43b-4e26-8210-54ae2fefda06"
+			"b231ddac-34ac-4273-94b6-e8cfe77ada99" "b7c7d163-de29-41b5-818c-9e2e7f870c9d"
+			"b7f7e00b-742d-47ba-ad07-1e7df9456bc4" "b868f2e8-ab2c-4731-8f61-852cd188e4d4"
+			"b9790d96-b149-4ef2-a469-16bce0fbfd5d" "bd571e76-d695-4ca1-935c-08290c81c7ef"
+			"be9fb5aa-e817-4238-9068-6ccd64a4096a" "c1e9a1c2-b425-4bfe-ba64-3acf0fc9d0c9"
+			"d7b090d0-baf4-4e0b-a7ce-543eccfbd581" "dc96443c-a0ab-41ce-ad52-317413613116"
+			"e9461cc8-d48f-4d25-80e3-cb4b1fc48dda" "e9fc880a-47a2-4ade-a511-176e26cd1e7c"
+			"eb66bcdd-50fe-47e6-80b1-663c6fd97fe6" "ee40d45d-9502-43a8-b263-d1c5c2d8e7b4"
+			"fa3f2e33-0f66-4b74-9522-a465f40149cb" "fe12e36f-a953-4dc0-91b5-a1562fe678cb"
+			"fea93d53-2c4f-4a1a-8139-75b249c4fbbc" "feb27be6-e0bf-4196-997b-f9cd5620751b"
+			"ffe50168-1e7a-4426-a1e3-84d3b5b60462"
 		)
 	)
 	(embedded_fonts no)
