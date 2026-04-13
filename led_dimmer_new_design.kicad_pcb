@@ -614,7 +614,7 @@
 			(uuid "5c71131a-155e-414c-ada2-ca9a976692e9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TerminalBlock_CUI.3dshapes/TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal.step"
+		(model "kicad-embed://TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3506,7 +3506,7 @@
 			(uuid "dc3f0f6e-067f-421d-89dd-b5e9a958c70e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_3D_LIBRARY}/KMR211G_LFS/3D/KMR211G_LFS.stp"
+		(model "C:/Git Repos/kicad_projects_library/Parts/KMR211G_LFS/3D/KMR211G_LFS.stp"
 			(offset
 				(xyz 0 0 0.01999999925)
 			)
@@ -9809,7 +9809,7 @@
 			(uuid "14980327-4276-4a3b-9f97-425cd35215ae")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_3D_LIBRARY}/5973324507F/3D/5973324507F.stp"
+		(model "C:/Git Repos/kicad_projects_library/Parts/5973324507F/3D/5973324507F.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10146,7 +10146,7 @@
 			(uuid "8bb8d029-4d38-4f5c-befa-550b33760d68")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_3D_LIBRARY}/5973324507F/3D/5973324507F.stp"
+		(model "C:/Git Repos/kicad_projects_library/Parts/5973324507F/3D/5973324507F.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14942,7 +14942,7 @@
 			(uuid "3f823a10-bd4f-4e03-a3c2-6ee01c85a6ba")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_3D_LIBRARY}/KMR211G_LFS/3D/KMR211G_LFS.stp"
+		(model "C:/Git Repos/kicad_projects_library/Parts/KMR211G_LFS/3D/KMR211G_LFS.stp"
 			(offset
 				(xyz 0 0 0.01999999925)
 			)
