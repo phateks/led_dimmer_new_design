@@ -6026,7 +6026,7 @@
 		(at 53.34 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "67531b42-282c-455f-9bed-58568ded0bb5")
+		(uuid "667de953-8971-4ce0-86cc-410776adbd60")
 	)
 	(junction
 		(at 36.83 35.56)
@@ -6135,6 +6135,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b28bd929-9722-477c-ac89-cfff6b060d78")
+	)
+	(junction
+		(at 53.34 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b637ab4d-7478-4fa8-ba1c-f230e353eacb")
 	)
 	(junction
 		(at 39.37 209.55)
@@ -6327,12 +6333,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fb569326-c89a-4c05-bcf7-89d72395c982")
-	)
-	(junction
-		(at 53.34 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fca0b984-9314-41a1-94f6-1711a5ef04c8")
 	)
 	(no_connect
 		(at 101.6 198.12)
@@ -6958,16 +6958,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 110.49) (xy 53.34 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f268b5d-f61e-4af0-9ea3-0f74efbb5b6f")
-	)
-	(wire
-		(pts
 			(xy 134.62 195.58) (xy 134.62 198.12)
 		)
 		(stroke
@@ -7105,6 +7095,16 @@
 			(type default)
 		)
 		(uuid "58bcf434-0b7a-460c-b827-90bc3491cb5c")
+	)
+	(wire
+		(pts
+			(xy 53.34 107.95) (xy 53.34 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58c7d0a7-c052-4f11-a2f8-c4db169645cc")
 	)
 	(wire
 		(pts
@@ -7248,7 +7248,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 107.95) (xy 53.34 101.6)
+			(xy 53.34 101.6) (xy 53.34 107.95)
 		)
 		(stroke
 			(width 0)
@@ -7298,6 +7298,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 110.49) (xy 53.34 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "708cdb03-d52e-4cf1-82ad-87ba54c38a96")
+	)
+	(wire
+		(pts
 			(xy 168.91 177.8) (xy 168.91 181.61)
 		)
 		(stroke
@@ -7335,16 +7345,6 @@
 			(type default)
 		)
 		(uuid "7493598f-b049-488d-918c-80c560bd5e76")
-	)
-	(wire
-		(pts
-			(xy 53.34 113.03) (xy 53.34 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75977d6e-a743-4ea0-8c40-3a69a65ffada")
 	)
 	(wire
 		(pts
@@ -12705,6 +12705,171 @@
 		)
 	)
 	(symbol
+		(lib_id "Interface_Expansion:MCP23017x-x-ML")
+		(at 40.64 128.27 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c64b57c-e21c-40b5-b83d-de1b374ec802")
+		(property "Reference" "U1"
+			(at 43.7581 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "MCP23017x-x-ML"
+			(at 43.7581 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+			(at 35.56 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf"
+			(at 35.56 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "16-bit I/O expander, I2C, interrupts, w pull-ups, GPA7/GPB7 output only (https://microchip.my.site.com/s/article/GPA7---GPB7-Cannot-Be-Used-as-Inputs-In-MCP23017), QFN-28"
+			(at 40.64 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e7501a34-8f4f-4845-8f9e-0fd32db90a50")
+		)
+		(pin "2"
+			(uuid "b6338355-b901-41ce-9280-9339ab7e442c")
+		)
+		(pin "7"
+			(uuid "8dd9ee23-5284-4073-ab85-c46b35de406d")
+		)
+		(pin "16"
+			(uuid "63353926-0819-4990-b8fa-75165d474480")
+		)
+		(pin "14"
+			(uuid "9f67c3b3-0fc2-448b-ab9a-9072dbe4e9ed")
+		)
+		(pin "23"
+			(uuid "551af1f2-e8dd-4e02-8e63-ff4baa8436a6")
+		)
+		(pin "25"
+			(uuid "779e685b-8f9e-4b14-8c75-5df640ff45fa")
+		)
+		(pin "28"
+			(uuid "82ba68c0-6d3c-4543-afbf-d1c73c737040")
+		)
+		(pin "6"
+			(uuid "2663a3e8-0577-4bb7-be3e-e51f60f1433d")
+		)
+		(pin "17"
+			(uuid "af94a9f3-a063-4764-b9a7-591de61005ab")
+		)
+		(pin "19"
+			(uuid "a47ead7e-fe3e-41fb-a34c-a48a1bc2face")
+		)
+		(pin "5"
+			(uuid "60ee711a-a0e9-4166-be95-f78300e0384e")
+		)
+		(pin "8"
+			(uuid "e7405512-5534-4e96-bfa1-ce604a245caa")
+		)
+		(pin "9"
+			(uuid "aa7eabba-860c-44bd-a83d-ad79a5ce3826")
+		)
+		(pin "10"
+			(uuid "4b0947c5-9653-473d-b6bd-b7cb9ab03b37")
+		)
+		(pin "12"
+			(uuid "7b4edaea-a7b0-4bd9-9654-9b21a6546b46")
+		)
+		(pin "13"
+			(uuid "87d42515-e488-49f3-97cc-36daadb63b08")
+		)
+		(pin "15"
+			(uuid "f9a4199d-f8d5-4a69-8e25-822407563e2e")
+		)
+		(pin "3"
+			(uuid "89144ce4-e3c5-4cc3-8fd4-78225da187a0")
+		)
+		(pin "4"
+			(uuid "4e9f338e-239b-4c86-9509-12ba807753be")
+		)
+		(pin "11"
+			(uuid "794b03f7-3e43-4af5-858a-fdcfde3d5d4d")
+		)
+		(pin "20"
+			(uuid "18fe8281-b9ab-4ff9-9ada-5566a40e45ce")
+		)
+		(pin "18"
+			(uuid "ed6fc801-4d4a-4f4d-9680-da70a3f0254d")
+		)
+		(pin "21"
+			(uuid "718180ec-7273-41b5-af25-9753da4152da")
+		)
+		(pin "22"
+			(uuid "cc10751e-aa19-4fdf-bcb3-14eacd89490e")
+		)
+		(pin "24"
+			(uuid "9a6e14d9-2501-47e6-aec9-5f19909cd125")
+		)
+		(pin "26"
+			(uuid "77b76f1a-f93d-497d-9785-ffd5aae99243")
+		)
+		(pin "27"
+			(uuid "2fed5f9a-1b76-478c-bb46-19421b282027")
+		)
+		(pin "29"
+			(uuid "7098b59a-7a87-4e63-aecb-e107e0cbf873")
+		)
+		(instances
+			(project "led_dimmer_new_design"
+				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
 		(at 118.11 100.33 0)
 		(unit 1)
@@ -16682,7 +16847,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_Amphenol_12401610E4-2A"
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 			(at 307.34 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -17896,171 +18061,6 @@
 			(project "led_dimmer_new_design"
 				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
 					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Interface_Expansion:MCP23017x-x-ML")
-		(at 40.64 128.27 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dfb8a26b-77be-42b3-acc3-25dc60a67e93")
-		(property "Reference" "U4"
-			(at 38.4967 156.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MCP23017x-x-ML"
-			(at 38.4967 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
-			(at 35.56 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf"
-			(at 35.56 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "16-bit I/O expander, I2C, interrupts, w pull-ups, GPA7/GPB7 output only (https://microchip.my.site.com/s/article/GPA7---GPB7-Cannot-Be-Used-as-Inputs-In-MCP23017), QFN-28"
-			(at 40.64 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "ca1924fb-a881-4b2d-809d-53e80df0d565")
-		)
-		(pin "1"
-			(uuid "7170335c-e726-4125-8eca-723cce991a4c")
-		)
-		(pin "9"
-			(uuid "f8594828-0376-4dbb-82bc-e74e902f5b6d")
-		)
-		(pin "23"
-			(uuid "c0b1b12d-bac1-4d42-a6e3-351c590239bc")
-		)
-		(pin "18"
-			(uuid "4192088b-4d3c-46eb-ab91-dcb7fee5518e")
-		)
-		(pin "27"
-			(uuid "6a9a8af2-024e-4545-be72-5edff4c2cd39")
-		)
-		(pin "29"
-			(uuid "62f37dab-db96-476e-8b8f-5a6cc141407f")
-		)
-		(pin "25"
-			(uuid "4a874f5a-078e-4ad9-a2d7-55b25f191e16")
-		)
-		(pin "2"
-			(uuid "79ed5a59-e138-4a43-af64-c6ceacaa3d54")
-		)
-		(pin "5"
-			(uuid "8ee03612-2eb3-431a-8766-9c5edb3c158c")
-		)
-		(pin "6"
-			(uuid "636f559b-ed11-432a-9e88-c3d539c2a201")
-		)
-		(pin "3"
-			(uuid "5a1d8600-a2e0-4bc2-a119-8a9d453fcb96")
-		)
-		(pin "8"
-			(uuid "94d77f00-8b5f-4a82-b2f7-7816255f42a8")
-		)
-		(pin "21"
-			(uuid "3aada6c6-19e0-45cb-9ae7-418085b6197b")
-		)
-		(pin "7"
-			(uuid "233dcfc5-b30a-4848-acf5-765530af749a")
-		)
-		(pin "12"
-			(uuid "64804e14-96e6-46a5-a6e4-429e89c76771")
-		)
-		(pin "10"
-			(uuid "8a9f7dbd-954c-4fb1-a38d-1bc15cad186a")
-		)
-		(pin "14"
-			(uuid "ea42f398-5fbf-4277-9524-2d5b254b7d46")
-		)
-		(pin "15"
-			(uuid "370fdfc2-96da-4474-b5ca-d1a698820ac3")
-		)
-		(pin "13"
-			(uuid "109ee0ac-1198-47ba-8f19-2d3729ed9d77")
-		)
-		(pin "16"
-			(uuid "2393410e-64f8-4729-a617-d8890ad12738")
-		)
-		(pin "17"
-			(uuid "19a07614-47b3-4ca5-abb1-42dd3d13146d")
-		)
-		(pin "19"
-			(uuid "3370f02e-77c3-418b-ba95-ed880219a1c4")
-		)
-		(pin "20"
-			(uuid "a60d119f-35bd-4f96-a5f1-a7f6ffd0ca05")
-		)
-		(pin "11"
-			(uuid "0bda85c3-0166-4ed7-aad8-a1721876ae4a")
-		)
-		(pin "22"
-			(uuid "516bc71f-2bf6-44ff-9e01-3e10acc1c06a")
-		)
-		(pin "26"
-			(uuid "a99fd62c-327b-4e45-aeb2-bc4543bd7d75")
-		)
-		(pin "24"
-			(uuid "7d69a639-43b9-4993-b8d4-a725ecac47ce")
-		)
-		(pin "28"
-			(uuid "844f7940-7bea-48d9-afd3-53ca670b0267")
-		)
-		(instances
-			(project "led_dimmer_new_design"
-				(path "/6f91a2da-107b-4a2c-b948-7083cc407ac3"
-					(reference "U4")
 					(unit 1)
 				)
 			)

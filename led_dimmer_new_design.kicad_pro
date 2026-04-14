@@ -50,7 +50,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.2
+          "min_clearance": 0.5
         }
       },
       "diff_pair_dimensions": [
@@ -669,7 +669,7 @@
         "uuid": "6f91a2da-107b-4a2c-b948-7083cc407ac3"
       }
     ],
-    "used_designators": "R26,IC2,U1,Q1-4",
+    "used_designators": "J6,R26,IC2,U1,Q1-4",
     "variants": []
   },
   "sheets": [
