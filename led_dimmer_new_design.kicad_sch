@@ -4,6 +4,13 @@
 	(generator_version "10.0")
 	(uuid "6f91a2da-107b-4a2c-b948-7083cc407ac3")
 	(paper "A3")
+	(title_block
+		(title "4ch dimmer esp32")
+		(date "2026-04-22")
+		(rev "v0.1")
+		(company "vlad")
+		(comment 1 "4ch dimmer with esp32 and mcp23017 for external controls")
+	)
 	(lib_symbols
 		(symbol "Connector:Screw_Terminal_01x02"
 			(pin_names
