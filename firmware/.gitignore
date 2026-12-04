@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+*.bin
+ldtest
+ldtest.exe
+src/web_index.h
