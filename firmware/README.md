@@ -61,6 +61,22 @@ Butonul **BOOT ținut 10 s** cu placa pornită repornește în AP-ul de configur
 
 Configurația se păstrează la actualizare.
 
+## Release
+
+Release-urile se fac automat de GitHub Actions (`.github/workflows/firmware-release.yml`):
+
+1. Pui un tag `fw-v<versiune>` și îl trimiți:
+   ```bash
+   git tag fw-v1.0.1
+   git push origin fw-v1.0.1
+   ```
+2. GitHub rulează testele, compilează și publică release-ul **Firmware 1.0.1** cu:
+   - `led_dimmer-1.0.1.bin`: pentru actualizare (Sistem → Actualizare firmware, sau OTA);
+   - `led_dimmer-1.0.1-factory.bin`: imagine completă pentru o placă nouă, la adresa `0x0`;
+   - `SHA256SUMS.txt`.
+
+Versiunea afișată în interfață și în Home Assistant se ia din tag, deci nu trebuie schimbată de mână în `src/app.h`. Pentru o compilare de probă fără release: **Actions → Firmware release → Run workflow**. Fișierele apar ca artifact al rulării.
+
 ## Home Assistant / MQTT
 
 | Topic | Conținut |
