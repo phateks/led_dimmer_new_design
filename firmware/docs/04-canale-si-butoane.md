@@ -55,6 +55,7 @@ Lași lista „Butoane jos” goală.
 | **Apăsare lungă după (ms)** | 400 | Sub acest timp apăsarea e scurtă (on/off), peste e lungă (dim). |
 | **Ieșire minimă (%)** | 0 | PWM-ul la 1% luminozitate. Ridică-l (2–5%) dacă banda pâlpâie sau nu aprinde la luminozitate mică. |
 | **Ieșire maximă (%)** | 100 | PWM-ul la 100%. Coboară-l ca să limitezi curentul sau căldura benzii. |
+| **Tranziție (ms)** | 1000 | Aprinderea, stingerea și schimbarea luminozității din HA sau din interfață se fac lin, în timpul ăsta (pentru 0 → 100%; o schimbare mai mică durează proporțional mai puțin). 0 = instant. Comutatoarele on/off nu au tranziție. |
 | **Curbă (gamma)** | 2.0 | Ochiul vede luminozitatea neliniar. Cu 2.0, pașii par egali pe toată plaja. 1.0 = liniar (jumătate din slider = jumătate din PWM, dar pare aproape la fel de luminos ca maximul). |
 
 Formula: `PWM = min + (max − min) × luminozitate^gamma` (canal aprins), `PWM = 0` (stins).

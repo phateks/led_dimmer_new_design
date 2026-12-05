@@ -43,7 +43,7 @@ Banda LED primește + permanent din VCC, iar MOSFET-ul comută minusul (low-side
 | 18 / 19 | USB D− / D+ | USB nativ (CDC), fără convertor |
 | 2, 8 | – | pull-up la 3,3 V (pini de boot) |
 
-PWM-ul folosește perifericul LEDC: 100–20000 Hz, rezoluție automată până la 14 biți. La pornire pinii sunt intrări, iar pull-down-urile de 10 kΩ țin MOSFET-urile închise, deci LED-urile nu clipesc la boot.
+PWM-ul folosește perifericul LEDC: 100–20000 Hz, rezoluție automată până la 13 biți (la 14 biți, cât ar permite ESP32-C3, 100% nu merge: canalul s-ar stinge la maxim). La pornire pinii sunt intrări, iar pull-down-urile de 10 kΩ țin MOSFET-urile închise, deci LED-urile nu clipesc la boot.
 
 ## I²C
 

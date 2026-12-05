@@ -31,6 +31,7 @@ struct DevCfg {
   uint8_t minPct = 0;       // output duty at 1% brightness (0-10V drivers often need an offset)
   uint8_t maxPct = 100;     // output duty at 100% brightness
   float gamma = 1.0f;       // brightness curve
+  uint16_t fadeMs = 1000;   // soft start / stop / level changes: time for a 0 -> 100 % change (0 = instant)
   bool restore = true;      // restore last state after power loss
 };
 
@@ -80,11 +81,18 @@ class Engine {
   void edge(int d, int list, int idx, bool pressed, uint32_t now);
   void startRamp(int d, int list, int idx, uint32_t now);
   void apply(int d, bool notify = true);
+  void output(int d);  // write the (fading) current value of device d
   bool anyOn(const DevCfg& c, const bool* in) const;
 
   std::vector<DevCfg> cfg_;
   std::vector<DevState> st_;
   std::vector<Rt> rt_;
+  struct Fx {               // what is on the output right now (fades towards the state)
+    float lv = 0;           // 0 = dark
+    bool init = false;
+  };
+  std::vector<Fx> fx_;
+  uint32_t lastTick_ = 0;
   bool prev_[N_IN] = {};
   bool init_ = false;
   float duty_[N_OUT] = {};

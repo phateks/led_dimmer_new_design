@@ -18,6 +18,7 @@ void Engine::configure(const std::vector<DevCfg>& devs) {
   cfg_ = devs;
   st_ = ns;
   rt_.assign(devs.size(), Rt());
+  fx_.assign(devs.size(), Fx());
   for (size_t i = 0; i < devs.size(); ++i) {
     rt_[i].tA.assign(devs[i].inA.size(), 0);
     rt_[i].tB.assign(devs[i].inB.size(), 0);
@@ -149,6 +150,22 @@ void Engine::startRamp(int d, int list, int idx, uint32_t now) {
 }
 
 void Engine::tick(uint32_t now) {
+  // Fades: move what is on the output towards the state, at 100 % per fadeMs
+  uint32_t dt = lastTick_ ? now - lastTick_ : 0;
+  if (dt > 200) dt = 200;
+  lastTick_ = now;
+  for (size_t d = 0; d < cfg_.size(); ++d) {
+    const DevCfg& c = cfg_[d];
+    if (c.type != DT_DIMMER || !c.fadeMs || !dt) continue;
+    const DevState& s = st_[d];
+    Fx& f = fx_[d];
+    float tgt = s.on ? s.level : 0.0f;
+    if (f.lv == tgt) continue;
+    float k = (float)dt / c.fadeMs;
+    f.lv = f.lv < tgt ? fminf(tgt, f.lv + k) : fmaxf(tgt, f.lv - k);
+    output((int)d);
+  }
+
   for (size_t d = 0; d < cfg_.size(); ++d) {
     const DevCfg& c = cfg_[d];
     if (c.type != DT_DIMMER) continue;
@@ -210,17 +227,30 @@ void Engine::setState(int d, const DevState& s) {
 void Engine::apply(int d, bool notify) {
   const DevCfg& c = cfg_[d];
   const DevState& s = st_[d];
+  Fx& f = fx_[d];
+  // Switches, fade = 0 and the very first apply after configure() jump straight to the state.
+  // Otherwise tick() fades the output; the state (HA, web) changes at once.
+  if (c.type == DT_SWITCH || !c.fadeMs || !f.init) {
+    f.lv = s.on ? (c.type == DT_SWITCH ? 1.0f : s.level) : 0.0f;
+    f.init = true;
+    output(d);
+  }
+  if (notify && chFn_) chFn_(d, ctx_);
+}
+
+void Engine::output(int d) {
+  const DevCfg& c = cfg_[d];
+  const Fx& f = fx_[d];
   float duty = 0;
-  if (s.on) {
+  if (f.lv > 0.0005f) {
     if (c.type == DT_SWITCH) duty = 1.0f;
     else {
       float g = c.gamma > 0.1f ? c.gamma : 1.0f;
-      duty = c.minPct / 100.0f + (c.maxPct - c.minPct) / 100.0f * powf(s.level, g);
+      duty = c.minPct / 100.0f + (c.maxPct - c.minPct) / 100.0f * powf(f.lv, g);
     }
   }
   if (c.out < N_OUT) {
     duty_[c.out] = duty;
     if (outFn_) outFn_(c.out, duty, ctx_);
   }
-  if (notify && chFn_) chFn_(d, ctx_);
 }

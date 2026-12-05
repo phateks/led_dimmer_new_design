@@ -75,7 +75,7 @@ La fiecare compilare, `scripts/embed_web.py` comprimă `web/index.html` în `src
 [sys] LED Dimmer 1.0.0
 [cfg] no config, using defaults (4 dimmers, IN1/IN2 -> CH1 ...)
 [hw] 0x20 MCP23017 butoane IN1-8         OK
-[hw] PWM 1000 Hz, 14 bit
+[hw] PWM 1000 Hz, 13 bit
 [net] setup AP 'LedDimmer-91C4' started (pass 'leddimmer') -> http://192.168.4.1
 ```
 

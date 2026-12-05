@@ -38,7 +38,7 @@ static const uint8_t DEBOUNCE = 3;  // samples (x 10 ms)
 static float duty_[N_OUT];
 static uint32_t pwmWritten_[N_OUT];
 static uint16_t freq_ = 1000;
-static uint8_t bits_ = 14;
+static uint8_t bits_ = 13;
 static uint32_t lastRetry_ = 0;
 
 // ---------------------------------------------------------------- I2C utils
@@ -59,10 +59,12 @@ static bool rd(uint8_t addr, uint8_t reg, uint8_t* buf, uint8_t n) {
 }
 
 // ---------------------------------------------------------------- PWM (LEDC)
-// Highest resolution the 80 MHz LEDC clock allows at this frequency (C3 max 14 bit)
+// Highest resolution the 80 MHz LEDC clock allows at this frequency, capped at 13 bit.
+// The C3 timer is 14 bit wide, but at 14 bit "fully on" does not work: Arduino-ESP32 writes
+// 2^bits for 100 % and 2^14 overflows the duty register -> the channel went OFF at 100 %.
 static uint8_t bitsFor(uint16_t hz) {
   uint8_t b = 1;
-  while (b < 14 && (80000000UL >> (b + 1)) >= hz) ++b;
+  while (b < 13 && (80000000UL >> (b + 1)) >= hz) ++b;
   return b;
 }
 

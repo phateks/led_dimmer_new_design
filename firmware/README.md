@@ -12,7 +12,7 @@ Firmware propriu pentru placa **4Channel LED Controller** din acest repo (ESP32-
 
 | Funcție | Pe scurt |
 |---|---|
-| Canale | 4 ieșiri PWM pe MOSFET (CH1…CH4 = J1…J4), 100 – 20000 Hz, până la 14 biți. Curbă gamma, ieșire minimă și maximă pe canal. |
+| Canale | 4 ieșiri PWM pe MOSFET (CH1…CH4 = J1…J4), 100 – 20000 Hz, până la 13 biți. Curbă gamma, ieșire minimă și maximă, tranziție lină (soft start/stop) pe canal. |
 | Butoane | 8 intrări pe J11 (IN1…IN8). Dimmer cu 2 butoane (sus/jos) sau cu 1 buton. Un canal poate fi și comutator simplu on/off. Butonul **Învață** recunoaște singur butonul apăsat. |
 | Implicit | IN1 ▲ / IN2 ▼ → CH1, IN3 / IN4 → CH2, IN5 / IN6 → CH3, IN7 / IN8 → CH4. |
 | Rețea | WiFi, DHCP sau IP fix. AP de configurare la prima pornire și când rețeaua lipsește 60 s. |
