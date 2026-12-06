@@ -57,7 +57,7 @@ Broker, port, utilizator, parolă, prefixul topicurilor (implicit `leddimmer`) �
 
 ### Frecvența PWM
 
-Implicit **1000 Hz**, la 14 biți (16384 de trepte). Intervalul permis e 100 – 20000 Hz. Rezoluția scade automat la frecvențe mari: 11 biți la 20 kHz, tot fin pentru LED-uri.
+Implicit **1000 Hz**, la 13 biți (8192 de trepte). Rezoluția e limitată la 13 biți intenționat: la 14 biți canalul s-ar stinge la 100% (la fel ca la LedController_V2). Intervalul permis e 100 – 20000 Hz. Rezoluția scade automat la frecvențe mari: 11 biți la 20 kHz, tot fin pentru LED-uri.
 
 - **Banda „cântă”** (un fluierat slab, de la sursa de alimentare sau de la bandă): urcă frecvența (2000–4000 Hz) sau coboar-o sub pragul de auz.
 - **Camera telefonului vede dungi** pe benzi filmate: urcă frecvența.

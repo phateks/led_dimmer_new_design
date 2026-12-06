@@ -17,7 +17,7 @@
 |---|---|
 | Nu găsesc AP-ul `LedDimmer-XXXX` | LED-ul de stare trebuie să clipească rar. Dacă clipește repede, placa are o rețea salvată: așteaptă 60 s (pornește AP-ul de rezervă) sau ține **BOOT** 10 s. |
 | `leddimmer.local` nu se deschide | mDNS nu merge pe toate telefoanele și rețelele. Folosește IP-ul din router sau din **bara de sus** a interfeței. |
-| Semnal slab, deconectări | Uită-te la **Semnal WiFi** în HA: sub −75 dBm e la limită. Antena modulului (capătul fără ecran metalic) nu trebuie acoperită de metal; o carcasă metalică sau o doză în perete de beton scad mult semnalul. |
+| Semnal slab, deconectări, comenzi din HA care ajung cu întârziere | Uită-te la **Semnal WiFi** în HA: sub −75 dBm e la limită. Firmware-ul emite deja la puterea maximă (20 dBm) și fără economie de energie pe WiFi, la fel ca LedController_V2; în **Sistem → Hardware** apare „WiFi 20.0 dBm TX, fără economie energie”. Antena modulului (capătul fără ecran metalic) nu trebuie acoperită de metal; o carcasă metalică sau o doză în perete de beton scad mult semnalul. |
 | Am uitat parola interfeței | Ține **BOOT** 10 s: în modul AP interfața nu cere parolă. Schimbă sau șterge parola din **Sistem**. |
 
 ## Home Assistant
