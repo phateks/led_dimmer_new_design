@@ -17,7 +17,7 @@ Firmware propriu pentru placa **4Channel LED Controller** din acest repo (ESP32-
 | Implicit | IN1 ▲ / IN2 ▼ → CH1, IN3 / IN4 → CH2, IN5 / IN6 → CH3, IN7 / IN8 → CH4. |
 | Rețea | WiFi, DHCP sau IP fix. AP de configurare la prima pornire și când rețeaua lipsește 60 s. |
 | Home Assistant | MQTT discovery: `light` cu luminozitate pe fiecare canal, plus IP, uptime, semnal WiFi și un buton Restart. |
-| Întreținere | Backup/restaurare, actualizare firmware din browser (OTA), parolă pe interfață, stare live a butoanelor și canalelor, revenire la ultima stare după pana de curent. |
+| Întreținere | Backup/restaurare, actualizare firmware direct din release-urile GitHub (cu verificare SHA-256) sau din browser (OTA), parolă pe interfață, stare live a butoanelor și canalelor, revenire la ultima stare după pana de curent. |
 | Release | Automat pe GitHub la fiecare tag `fw-v*`, cu `.bin` de actualizare și imagine completă pentru plăci noi. |
 
 ## Pornire rapidă
@@ -53,6 +53,7 @@ src/storage.cpp    LittleFS (/config.json) + NVS (stări)
 src/net.*          WiFi / AP de configurare + captive portal + mDNS
 src/mqtt.*         MQTT + Home Assistant discovery
 src/web.*          server web, API REST, WebSocket live, OTA
+src/ghupdate.*     actualizare din release-urile GitHub (caută / instalează)
 src/main.cpp       taskul I/O (10 ms) + bucla principală + LED de stare
 web/index.html     interfața (inclusă automat în firmware la compilare)
 test/host/         teste unitare pe PC

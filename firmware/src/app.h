@@ -7,7 +7,7 @@
 #include "config.h"
 #include "logic.h"
 
-#define FW_VERSION "1.0.0"
+#define FW_VERSION "1.2.0-local"  // local builds only; the release workflow sets the version from the fw-v* tag
 
 // Command sent to the I/O task (from MQTT or the web UI)
 struct Cmd {

@@ -52,7 +52,7 @@ Broker, port, utilizator, parolă, prefixul topicurilor (implicit `leddimmer`) �
 | **General** | Numele plăcii (apare în Home Assistant), parola interfeței, frecvența PWM. |
 | **Hardware** | Starea expanderului MCP23017, frecvența și rezoluția PWM în uz, versiune firmware, MAC, uptime, RAM. |
 | **Backup / restaurare** | Descarcă toată configurația ca JSON, fără parole. La restaurare, parolele existente pe placă se păstrează. |
-| **Actualizare firmware** | Încarci un `.bin` (vezi [01 – Instalare](01-instalare.md#c-actualizare-prin-rețea-ota)). |
+| **Actualizare firmware** | Versiunea instalată și ultima de pe GitHub. **Caută actualizare** → **Actualizează la x.y.z** instalează direct din release, cu verificare SHA-256. Sub **Încarcă manual un fișier .bin** poți pune un `.bin` de pe PC (vezi [01 – Instalare](01-instalare.md#c-actualizare-prin-rețea-ota)). |
 | **Repornire** | Repornire simplă, repornire în modul AP, resetare din fabrică. |
 
 ### Frecvența PWM

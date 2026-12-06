@@ -82,6 +82,9 @@ th{color:var(--mute);font-weight:500}
 .nets div{padding:6px 10px;cursor:pointer;display:flex;justify-content:space-between}
 .nets div:hover{background:var(--panel2)}
 progress{width:100%}
+.ghrow{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid var(--line);font-size:14px}.ghrow span:first-child{color:var(--mute)}
+.ghnotes{margin-top:10px;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:13px}.ghnotes ul{margin:4px 0;padding-left:18px}.ghnotes li{margin:3px 0}.ghnotes .d{color:var(--mute);font-size:12px}
+.ghman{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}.ghman summary{cursor:pointer;color:var(--mute);font-size:13px}
 .lvrow{display:flex;align-items:center;gap:8px}.lvrow input{flex:1}.lvrow span{min-width:36px;text-align:right;margin-top:8px}
 .io2{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}
 .cell .pct{font-weight:400;color:var(--mute);font-size:11px}.cell.on .pct{color:var(--on)}
@@ -189,9 +192,21 @@ progress{width:100%}
         <label class="btn sec">Restaurează din fișier<input type="file" accept=".json" style="display:none" onchange="restore(this)"></label></div>
     </div>
     <div class="card"><h2>Actualizare firmware</h2>
-      <div class="mute small">Fișierul <code>firmware.bin</code> din <code>.pio/build/led_dimmer/</code>.</div>
-      <div class="acts"><label class="btn sec">Alege firmware.bin<input type="file" accept=".bin" style="display:none" onchange="ota(this)"></label></div>
-      <progress id="otaP" value="0" max="100" style="display:none;margin-top:10px"></progress>
+      <div class="ghrow"><span>Versiune instalată</span><b id="ghCur">–</b></div>
+      <div class="ghrow"><span>Ultima versiune pe GitHub</span><span id="ghLat" class="mute">–</span></div>
+      <div id="ghMsg" class="small" style="margin-top:8px;display:none"></div>
+      <div id="ghNotes" class="ghnotes" style="display:none"></div>
+      <progress id="ghP" value="0" max="100" style="display:none;margin-top:10px"></progress>
+      <div class="acts">
+        <button id="ghChk" class="btn sec" onclick="ghCheck()">Caută actualizare</button>
+        <button id="ghInst" class="btn" style="display:none" onclick="ghInstall(0)"></button>
+        <button id="ghRe" class="btn sec sm" style="display:none" onclick="ghInstall(1)"></button>
+      </div>
+      <details class="ghman"><summary>Încarcă manual un fișier .bin</summary>
+        <div class="mute small" style="margin-top:6px">Fișierul <code>led_dimmer-X.Y.Z.bin</code> din release (nu cel <code>-factory</code>) sau <code>firmware.bin</code> din <code>.pio/build/led_dimmer/</code>.</div>
+        <div class="acts"><label class="btn sec">Alege fișierul .bin<input type="file" accept=".bin" style="display:none" onchange="ota(this)"></label></div>
+        <progress id="otaP" value="0" max="100" style="display:none;margin-top:10px"></progress>
+      </details>
     </div>
     <div class="card"><h2>Repornire</h2>
       <div class="acts">
@@ -408,8 +423,40 @@ async function loadCfg(){const c=await api('/api/config');SAVED=clone(c);
   if(!DIRTY){CFG=c}else{CFG.net=c.net;CFG.mqtt=c.mqtt;CFG.sys=c.sys}
   LISTS.forEach(k=>{if(CFG[k]===undefined)CFG[k]=clone(c[k])})
   fillForms();renderAll()}
+// ---------------------------------------------------------------- firmware update from GitHub
+let GH=null,ghT=0;
+function ghNotesHtml(t){if(!t)return'';let h='',inL=false;for(const ln of t.split('\n')){const m=ln.match(/^\s*[-*]\s+(.*)/);
+  if(m){if(!inL){h+='<ul>';inL=true}h+='<li>'+esc(m[1])+'</li>'}else if(ln.trim()){if(inL){h=h.replace(/<\/li>$/,'<div class="d">'+esc(ln.trim())+'</div></li>')}else h+='<div>'+esc(ln.trim())+'</div>'}}
+  return h+(inL?'</ul>':'')}
+function renderGh(){const g=GH;if(!g)return;$('ghCur').textContent=g.cur;
+  const kb=n=>Math.round(n/1024)+' kB';
+  $('ghLat').textContent=g.latest?(g.latest+(g.date?' · '+g.date:'')):'–';$('ghLat').className=g.newer?'':'mute';
+  const msg=$('ghMsg'),st=g.state,busy=st=='checking'||st=='downloading'||st=='done';
+  let m='',col='';
+  if(st=='checking')m='Întreb GitHub…';
+  else if(st=='available'){m='● Versiune nouă disponibilă: '+g.latest+' ('+kb(g.size)+')';col='var(--ok)'}
+  else if(st=='uptodate')m=g.ahead?'Versiunea instalată e mai nouă decât ultimul release.':'Ai ultima versiune.';
+  else if(st=='downloading')m='Descarc de pe GitHub și scriu în flash… '+kb(g.done||0)+' / '+kb(g.size)+' · luminile merg în continuare';
+  else if(st=='done'){m='Instalat și verificat'+(g.verified?' (SHA-256 ✓)':'')+', repornesc…';col='var(--ok)'}
+  else if(st=='failed'){m=g.err||'Eroare';col='var(--err)'}
+  msg.style.display=m?'block':'none';msg.textContent=m;msg.style.color=col;
+  const n=$('ghNotes');const showN=g.notes&&(st=='available'||st=='downloading');n.style.display=showN?'block':'none';
+  if(showN)n.innerHTML='<b>Ce e nou în '+esc(g.latest)+'</b>'+ghNotesHtml(g.notes);
+  const p=$('ghP');p.style.display=st=='downloading'||st=='done'?'block':'none';p.value=st=='done'?100:(g.size?(g.done||0)/g.size*100:0);
+  $('ghChk').disabled=busy;$('ghChk').style.display=st=='done'?'none':'';
+  const i=$('ghInst');i.style.display=st=='available'?'':'none';i.textContent='Actualizează la '+(g.latest||'');
+  const r=$('ghRe');r.style.display=g.latest&&!g.newer&&(st=='uptodate'||st=='failed')?'':'none';r.textContent='Reinstalează '+(g.latest||'');
+  if(st=='failed'&&g.newer){i.style.display='';i.textContent='Încearcă din nou: '+g.latest}
+}
+async function ghPoll(){clearTimeout(ghT);try{GH=await api('/api/fw/status');renderGh();
+  if(GH.state=='done'){setTimeout(()=>location.reload(),15000);return}
+  if(GH.state=='checking'||GH.state=='downloading')ghT=setTimeout(ghPoll,700)}catch(e){ghT=setTimeout(ghPoll,2000)}}
+async function ghCheck(){try{const j=await api('/api/fw/check',{method:'POST'});GH=j.st;renderGh();ghPoll()}catch(e){toast(e.message,1)}}
+async function ghInstall(force){const g=GH||{};
+  if(!confirm((force?'Reinstalez ':'Actualizez la ')+g.latest+' de pe GitHub? Placa repornește la final.'))return;
+  try{const j=await api('/api/fw/install'+(force?'?force=1':''),{method:'POST'});GH=j.st;renderGh();if(!j.ok)toast(j.err,1);ghPoll()}catch(e){toast(e.message,1)}}
 async function init(){try{const i=await api('/api/info');HW=i.hw;ST=i.status;INS='0'.repeat(HW.inputs.length);renderStatus();
-    await loadCfg();if(ST.setup)tab('net');wsOpen()}catch(e){toast('Nu pot încărca datele: '+e.message,1);setTimeout(init,3000)}}
+    await loadCfg();if(ST.setup)tab('net');wsOpen();ghPoll()}catch(e){toast('Nu pot încărca datele: '+e.message,1);setTimeout(init,3000)}}
 $('s_host').oninput=()=>$('hostPrev').textContent=$('s_host').value||'leddimmer';
 window.onbeforeunload=e=>{if(DIRTY){e.preventDefault();return ''}};
 init();

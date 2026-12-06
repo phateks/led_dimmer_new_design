@@ -32,7 +32,12 @@ Din site merge la fel: **Releases → Draft a new release**, la „Choose a tag�
 | `led_dimmer-1.0.1-factory.bin` | Placă nouă, prin USB-C, la adresa `0x0` |
 | `SHA256SUMS.txt` | Sumele de control |
 
-Lista de schimbări se generează din commit-urile de la release-ul anterior.
+Textul release-ului are două părți:
+
+- **### Modificări**: mesajele commit-urilor tale (titlu + descriere) de la release-ul `fw-v*` anterior, doar cele care ating `firmware/` sau workflow-ul. Liniile automate (`Co-Authored-By`, `Claude-Session`) sunt scoase. Asta e și lista pe care o arată placa la **Caută actualizare**, așa că merită descrieri clare în commit-uri.
+- **### Instalare**: instrucțiunile pentru placă existentă (actualizare) și placă nouă (`-factory.bin`).
+
+Placa găsește singură release-ul nou: caută pe `https://api.github.com/repos/phateks/led_dimmer_new_design/releases/latest` fișierul `led_dimmer-<versiune>.bin`. Pentru asta repo-ul trebuie să rămână **public**. Un release marcat „pre-release” sau „draft” nu e văzut de plăci.
 
 ## Versiunea
 

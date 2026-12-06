@@ -93,4 +93,4 @@ ESP32-C3 are un singur nucleu. Task-ul `io` are prioritate mai mare decât bucla
 | `src/main.cpp` | Task-ul I/O, bucla principală, butonul BOOT, LED-ul de stare |
 | `web/index.html` | Interfața (comprimată automat în firmware) |
 
-Partițiile sunt `min_spiffs.csv`: două partiții de aplicație de 1,9 MB (pentru OTA) și un LittleFS mic pentru configurație. Firmware-ul ocupă ~65% dintr-o partiție de aplicație.
+Partițiile sunt `min_spiffs.csv`: două partiții de aplicație de 1,9 MB (pentru OTA) și un LittleFS mic pentru configurație. Firmware-ul ocupă ~75% dintr-o partiție de aplicație (include clientul HTTPS pentru actualizarea de pe GitHub).

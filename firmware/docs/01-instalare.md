@@ -87,8 +87,12 @@ La fiecare compilare, `scripts/embed_web.py` comprimă `web/index.html` în `src
 
 ## C. Actualizare prin rețea (OTA)
 
-1. **Din browser:** interfața plăcii → **Sistem → Actualizare firmware** → alegi `led_dimmer-x.y.z.bin` din release sau `.pio/build/led_dimmer/firmware.bin` din compilarea ta. Placa repornește singură după încărcare.
-2. **Din PlatformIO:**
+1. **Direct de pe GitHub (cel mai simplu):** interfața plăcii → **Sistem → Actualizare firmware** → **Caută actualizare**. Dacă există un release mai nou, apare cu lista de modificări și butonul **Actualizează la x.y.z**. Placa descarcă singură `led_dimmer-x.y.z.bin` prin HTTPS, verifică amprenta SHA-256 publicată de GitHub, îl scrie și repornește. Dacă descărcarea se întrerupe sau amprenta nu se potrivește, rămâne firmware-ul vechi. Luminile și butoanele merg în timpul descărcării. Cu **Reinstalează** pui din nou ultimul release (și peste o compilare locală `-local`). Placa trebuie să aibă acces la internet.
+
+   ![Actualizare de pe GitHub](img/07-actualizare.png)
+
+2. **Din browser, manual:** aceeași secțiune → **Încarcă manual un fișier .bin** → `led_dimmer-x.y.z.bin` din release (nu cel `-factory`) sau `.pio/build/led_dimmer/firmware.bin` din compilarea ta. Placa repornește singură după încărcare.
+3. **Din PlatformIO:**
    ```bash
    pio run -e led_dimmer_ota -t upload
    ```
